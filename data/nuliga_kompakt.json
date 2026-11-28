@@ -1,6 +1,6 @@
 {
  "team": "TV Wächtersbach",
- "erstellt": "2026-11-24T06:24",
+ "erstellt": "2026-11-28T21:13",
  "spiele": [
   {
    "nr": "3",
@@ -1066,7 +1066,7 @@
    "gegner": "HSG Rodgau/N.-Roden III",
    "tore_eigene": 25,
    "tore_gegner": 24,
-   "status": "offen",
+   "status": "genehmigt",
    "halbzeit": "13:12",
    "zweite_halbzeit": "12:12",
    "spieler": [
@@ -1161,50 +1161,175 @@
      "rot": false
     }
    ]
+  },
+  {
+   "nr": "71",
+   "datum": "2026-11-28",
+   "zeit": "19:30",
+   "ort": "Philipp-Fenn-Halle",
+   "heimspiel": false,
+   "gegner": "HSG Dietzenbach",
+   "tore_eigene": 36,
+   "tore_gegner": 37,
+   "status": "offen",
+   "halbzeit": "16:18",
+   "zweite_halbzeit": "20:19",
+   "spieler": [
+    {
+     "nr": 3,
+     "name": "Franke, Nils",
+     "tore": 1,
+     "tore7": 1,
+     "versuche7": 1,
+     "gelb": false,
+     "zeitstrafen": 0,
+     "rot": false
+    },
+    {
+     "nr": 5,
+     "name": "Grimm, Niklas",
+     "tore": 3,
+     "tore7": 0,
+     "versuche7": 0,
+     "gelb": false,
+     "zeitstrafen": 0,
+     "rot": false
+    },
+    {
+     "nr": 9,
+     "name": "Wurst, Marius",
+     "tore": 0,
+     "tore7": 0,
+     "versuche7": 0,
+     "gelb": false,
+     "zeitstrafen": 1,
+     "rot": false
+    },
+    {
+     "nr": 10,
+     "name": "Keil, Sebastian",
+     "tore": 5,
+     "tore7": 0,
+     "versuche7": 0,
+     "gelb": false,
+     "zeitstrafen": 0,
+     "rot": false
+    },
+    {
+     "nr": 13,
+     "name": "Meyer, Moritz",
+     "tore": 1,
+     "tore7": 0,
+     "versuche7": 0,
+     "gelb": false,
+     "zeitstrafen": 0,
+     "rot": false
+    },
+    {
+     "nr": 14,
+     "name": "Weltle, Nils",
+     "tore": 3,
+     "tore7": 0,
+     "versuche7": 0,
+     "gelb": false,
+     "zeitstrafen": 0,
+     "rot": false
+    },
+    {
+     "nr": 18,
+     "name": "Hartmann, Tim",
+     "tore": 2,
+     "tore7": 1,
+     "versuche7": 2,
+     "gelb": false,
+     "zeitstrafen": 0,
+     "rot": true
+    },
+    {
+     "nr": 22,
+     "name": "Höhn, Timo",
+     "tore": 2,
+     "tore7": 0,
+     "versuche7": 0,
+     "gelb": false,
+     "zeitstrafen": 0,
+     "rot": false
+    },
+    {
+     "nr": 23,
+     "name": "Kollmann, Frederik",
+     "tore": 9,
+     "tore7": 5,
+     "versuche7": 6,
+     "gelb": false,
+     "zeitstrafen": 2,
+     "rot": false
+    },
+    {
+     "nr": 71,
+     "name": "Schmidt, Merlin",
+     "tore": 6,
+     "tore7": 0,
+     "versuche7": 0,
+     "gelb": false,
+     "zeitstrafen": 0,
+     "rot": false
+    },
+    {
+     "nr": 94,
+     "name": "Sust, Ole",
+     "tore": 4,
+     "tore7": 0,
+     "versuche7": 0,
+     "gelb": false,
+     "zeitstrafen": 0,
+     "rot": false
+    }
+   ]
   }
  ],
  "spieler": [
   {
    "name": "Kollmann, Frederik",
    "verein": "TV Wächtersbach",
-   "spiele": 9,
-   "tore": 67,
-   "tore7": 13,
-   "versuche7": 17,
-   "zeitstrafen": 4,
+   "spiele": 10,
+   "tore": 76,
+   "tore7": 18,
+   "versuche7": 23,
+   "zeitstrafen": 6,
    "gelb": 5,
    "rot": 0,
-   "tore_pro_spiel": 7.44
+   "tore_pro_spiel": 7.6
   },
   {
    "name": "Grimm, Niklas",
    "verein": "TV Wächtersbach",
-   "spiele": 10,
-   "tore": 32,
+   "spiele": 11,
+   "tore": 35,
    "tore7": 0,
    "versuche7": 0,
    "zeitstrafen": 0,
    "gelb": 0,
    "rot": 0,
-   "tore_pro_spiel": 3.2
+   "tore_pro_spiel": 3.18
   },
   {
    "name": "Keil, Sebastian",
    "verein": "TV Wächtersbach",
-   "spiele": 9,
-   "tore": 29,
+   "spiele": 10,
+   "tore": 34,
    "tore7": 0,
    "versuche7": 0,
    "zeitstrafen": 2,
    "gelb": 0,
    "rot": 0,
-   "tore_pro_spiel": 3.22
+   "tore_pro_spiel": 3.4
   },
   {
    "name": "Weltle, Nils",
    "verein": "TV Wächtersbach",
-   "spiele": 9,
-   "tore": 27,
+   "spiele": 10,
+   "tore": 30,
    "tore7": 0,
    "versuche7": 0,
    "zeitstrafen": 2,
@@ -1213,100 +1338,100 @@
    "tore_pro_spiel": 3.0
   },
   {
-   "name": "Hartmann, Tim",
-   "verein": "TV Wächtersbach",
-   "spiele": 9,
-   "tore": 23,
-   "tore7": 18,
-   "versuche7": 23,
-   "zeitstrafen": 2,
-   "gelb": 0,
-   "rot": 0,
-   "tore_pro_spiel": 2.56
-  },
-  {
    "name": "Sust, Ole",
    "verein": "TV Wächtersbach",
-   "spiele": 9,
-   "tore": 23,
+   "spiele": 10,
+   "tore": 27,
    "tore7": 0,
    "versuche7": 0,
    "zeitstrafen": 1,
    "gelb": 0,
    "rot": 0,
-   "tore_pro_spiel": 2.56
+   "tore_pro_spiel": 2.7
   },
   {
-   "name": "Meyer, Moritz",
+   "name": "Hartmann, Tim",
    "verein": "TV Wächtersbach",
-   "spiele": 9,
-   "tore": 22,
-   "tore7": 0,
-   "versuche7": 0,
-   "zeitstrafen": 0,
-   "gelb": 3,
-   "rot": 0,
-   "tore_pro_spiel": 2.44
+   "spiele": 10,
+   "tore": 25,
+   "tore7": 19,
+   "versuche7": 25,
+   "zeitstrafen": 2,
+   "gelb": 0,
+   "rot": 1,
+   "tore_pro_spiel": 2.5
   },
   {
    "name": "Höhn, Timo",
    "verein": "TV Wächtersbach",
-   "spiele": 4,
-   "tore": 21,
+   "spiele": 5,
+   "tore": 23,
    "tore7": 1,
    "versuche7": 1,
    "zeitstrafen": 1,
    "gelb": 0,
    "rot": 0,
-   "tore_pro_spiel": 5.25
+   "tore_pro_spiel": 4.6
+  },
+  {
+   "name": "Meyer, Moritz",
+   "verein": "TV Wächtersbach",
+   "spiele": 10,
+   "tore": 23,
+   "tore7": 0,
+   "versuche7": 0,
+   "zeitstrafen": 0,
+   "gelb": 3,
+   "rot": 0,
+   "tore_pro_spiel": 2.3
   },
   {
    "name": "Franke, Nils",
    "verein": "TV Wächtersbach",
-   "spiele": 10,
-   "tore": 16,
-   "tore7": 0,
-   "versuche7": 0,
+   "spiele": 11,
+   "tore": 17,
+   "tore7": 1,
+   "versuche7": 1,
    "zeitstrafen": 9,
    "gelb": 2,
    "rot": 0,
-   "tore_pro_spiel": 1.6
-  },
-  {
-   "name": "Wurst, Marius",
-   "verein": "TV Wächtersbach",
-   "spiele": 9,
-   "tore": 13,
-   "tore7": 0,
-   "versuche7": 0,
-   "zeitstrafen": 3,
-   "gelb": 2,
-   "rot": 1,
-   "tore_pro_spiel": 1.44
+   "tore_pro_spiel": 1.55
   },
   {
    "name": "Schmidt, Merlin",
    "verein": "TV Wächtersbach",
-   "spiele": 9,
-   "tore": 11,
+   "spiele": 10,
+   "tore": 17,
    "tore7": 0,
    "versuche7": 0,
    "zeitstrafen": 4,
    "gelb": 2,
    "rot": 2,
-   "tore_pro_spiel": 1.22
+   "tore_pro_spiel": 1.7
+  },
+  {
+   "name": "Wurst, Marius",
+   "verein": "TV Wächtersbach",
+   "spiele": 10,
+   "tore": 13,
+   "tore7": 0,
+   "versuche7": 0,
+   "zeitstrafen": 4,
+   "gelb": 2,
+   "rot": 1,
+   "tore_pro_spiel": 1.3
   },
   {
    "name": "Wolf, Julian",
    "verein": "TV Wächtersbach",
-   "spiele": 9,
+   "spiele": 10,
    "tore": 7,
    "tore7": 0,
    "versuche7": 0,
    "zeitstrafen": 0,
    "gelb": 0,
    "rot": 0,
-   "tore_pro_spiel": 0.78
+   "tore_pro_spiel": 0.7
   },
   {
    "name": "Dehmer, Justin",
@@ -1359,14 +1484,14 @@
   {
    "name": "Tittel, Loris",
    "verein": "TV Wächtersbach",
-   "spiele": 9,
+   "spiele": 10,
    "tore": 1,
    "tore7": 0,
    "versuche7": 0,
    "zeitstrafen": 0,
    "gelb": 0,
    "rot": 0,
-   "tore_pro_spiel": 0.11
+   "tore_pro_spiel": 0.1
   },
   {
    "name": "Ziegler, Christian",
@@ -1407,7 +1532,7 @@
   {
    "name": "Kunst, Patrick",
    "verein": "TV Wächtersbach",
-   "spiele": 4,
+   "spiele": 5,
    "tore": 0,
    "tore7": 0,
    "versuche7": 0,
