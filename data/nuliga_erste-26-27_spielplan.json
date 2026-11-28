@@ -858,9 +858,9 @@
   "nr": "72",
   "heim": "SG Hainburg",
   "gast": "HSG Preagberg",
-  "ergebnis_roh": "0:0",
-  "tore_heim": 0,
-  "tore_gast": 0,
+  "ergebnis_roh": "16:21",
+  "tore_heim": 16,
+  "tore_gast": 21,
   "meeting": "8259021"
  },
  {
@@ -870,9 +870,9 @@
   "nr": "76",
   "heim": "TSG Offenbach-Bürgel II",
   "gast": "TV Altenhaßlau",
-  "ergebnis_roh": "2:2",
-  "tore_heim": 2,
-  "tore_gast": 2,
+  "ergebnis_roh": "12:14",
+  "tore_heim": 12,
+  "tore_gast": 14,
   "meeting": "8259152"
  },
  {
@@ -882,10 +882,10 @@
   "nr": "71",
   "heim": "HSG Dietzenbach",
   "gast": "TV Wächtersbach",
-  "ergebnis_roh": "0:0",
-  "tore_heim": 0,
-  "tore_gast": 0,
-  "meeting": null
+  "ergebnis_roh": "10:10",
+  "tore_heim": 10,
+  "tore_gast": 10,
+  "meeting": "8259115"
  },
  {
   "datum": "2026-11-28",
@@ -894,10 +894,10 @@
   "nr": "74",
   "heim": "HSG Oberhessen",
   "gast": "TGS Niederrodenbach",
-  "ergebnis_roh": "0:0",
-  "tore_heim": 0,
-  "tore_gast": 0,
-  "meeting": null
+  "ergebnis_roh": "8:8",
+  "tore_heim": 8,
+  "tore_gast": 8,
+  "meeting": "8259092"
  },
  {
   "datum": "2026-11-28",
