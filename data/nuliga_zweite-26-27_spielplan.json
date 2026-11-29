@@ -546,9 +546,9 @@
   "nr": "49",
   "heim": "HSG Dietzenbach II",
   "gast": "MSG Hanau/Erlensee",
-  "ergebnis_roh": "0:0",
-  "tore_heim": 0,
-  "tore_gast": 0,
+  "ergebnis_roh": "NG",
+  "tore_heim": null,
+  "tore_gast": null,
   "meeting": null
  },
  {
@@ -558,9 +558,9 @@
   "nr": "52",
   "heim": "HSG Dietesh./Mühlh. II",
   "gast": "TV Altenhaßlau II",
-  "ergebnis_roh": "0:0",
-  "tore_heim": 0,
-  "tore_gast": 0,
+  "ergebnis_roh": "NG",
+  "tore_heim": null,
+  "tore_gast": null,
   "meeting": null
  },
  {
@@ -582,9 +582,9 @@
   "nr": "54",
   "heim": "HSG Preagberg III",
   "gast": "TV Wächtersbach II",
-  "ergebnis_roh": "4:7",
-  "tore_heim": 4,
-  "tore_gast": 7,
+  "ergebnis_roh": "24:31",
+  "tore_heim": 24,
+  "tore_gast": 31,
   "meeting": "8259322"
  },
  {
@@ -594,10 +594,10 @@
   "nr": "50",
   "heim": "SG Hainburg II",
   "gast": "SG Hainhausen",
-  "ergebnis_roh": "0:0",
-  "tore_heim": 0,
-  "tore_gast": 0,
-  "meeting": null
+  "ergebnis_roh": "32:35",
+  "tore_heim": 32,
+  "tore_gast": 35,
+  "meeting": "8259375"
  },
  {
   "datum": "2026-11-29",
@@ -606,10 +606,10 @@
   "nr": "51",
   "heim": "HSG Kinzigtal",
   "gast": "TSG Offenbach-Bürgel III",
-  "ergebnis_roh": "Hölz.",
-  "tore_heim": null,
-  "tore_gast": null,
-  "meeting": null
+  "ergebnis_roh": "27:13",
+  "tore_heim": 27,
+  "tore_gast": 13,
+  "meeting": "8259291"
  },
  {
   "datum": "2026-12-05",

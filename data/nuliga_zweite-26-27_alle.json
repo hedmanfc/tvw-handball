@@ -1834,6 +1834,640 @@
   "gruppe": "492052"
  },
  {
+  "id": "8259291",
+  "status": "offen",
+  "nr": "51",
+  "datum": "2026-11-29",
+  "zeit": "18:00",
+  "ort": "Großsporthalle Steinau",
+  "heim": "HSG Kinzigtal",
+  "gast": "TSG Offenbach-Bürgel III",
+  "tore_heim": 27,
+  "tore_gast": 13,
+  "hz_heim": 12,
+  "hz_gast": 6,
+  "spieler": {
+   "heim": [
+    {
+     "nr": 2,
+     "name": "Sirsch, Julian",
+     "tore": 0,
+     "tore7": 0,
+     "versuche7": 0,
+     "gelb": true,
+     "zeitstrafen": 0,
+     "rot": false
+    },
+    {
+     "nr": 3,
+     "name": "Drechsler, Luca",
+     "tore": 1,
+     "tore7": 0,
+     "versuche7": 1,
+     "gelb": false,
+     "zeitstrafen": 0,
+     "rot": false
+    },
+    {
+     "nr": 4,
+     "name": "Drechsler, Julian",
+     "tore": 4,
+     "tore7": 0,
+     "versuche7": 0,
+     "gelb": true,
+     "zeitstrafen": 0,
+     "rot": false
+    },
+    {
+     "nr": 5,
+     "name": "Grieß, Pascal",
+     "tore": 4,
+     "tore7": 0,
+     "versuche7": 0,
+     "gelb": true,
+     "zeitstrafen": 0,
+     "rot": false
+    },
+    {
+     "nr": 6,
+     "name": "Hadwiger, Christof",
+     "tore": 2,
+     "tore7": 0,
+     "versuche7": 0,
+     "gelb": false,
+     "zeitstrafen": 0,
+     "rot": false
+    },
+    {
+     "nr": 8,
+     "name": "Marburger, Emil Noel",
+     "tore": 2,
+     "tore7": 0,
+     "versuche7": 0,
+     "gelb": false,
+     "zeitstrafen": 0,
+     "rot": false
+    },
+    {
+     "nr": 9,
+     "name": "Bartholomä, Finn",
+     "tore": 3,
+     "tore7": 0,
+     "versuche7": 0,
+     "gelb": false,
+     "zeitstrafen": 0,
+     "rot": false
+    },
+    {
+     "nr": 11,
+     "name": "Bolender, Fabian",
+     "tore": 0,
+     "tore7": 0,
+     "versuche7": 0,
+     "gelb": false,
+     "zeitstrafen": 0,
+     "rot": false
+    },
+    {
+     "nr": 14,
+     "name": "Meckl, Max",
+     "tore": 2,
+     "tore7": 0,
+     "versuche7": 0,
+     "gelb": false,
+     "zeitstrafen": 0,
+     "rot": false
+    },
+    {
+     "nr": 17,
+     "name": "Seum, Jonas",
+     "tore": 0,
+     "tore7": 0,
+     "versuche7": 0,
+     "gelb": false,
+     "zeitstrafen": 0,
+     "rot": false
+    },
+    {
+     "nr": 20,
+     "name": "Weigand, Nico",
+     "tore": 1,
+     "tore7": 1,
+     "versuche7": 1,
+     "gelb": false,
+     "zeitstrafen": 0,
+     "rot": false
+    },
+    {
+     "nr": 73,
+     "name": "Schlegel, Nick Patrick",
+     "tore": 0,
+     "tore7": 0,
+     "versuche7": 0,
+     "gelb": false,
+     "zeitstrafen": 0,
+     "rot": false
+    },
+    {
+     "nr": 91,
+     "name": "Heil, Mario",
+     "tore": 8,
+     "tore7": 3,
+     "versuche7": 3,
+     "gelb": false,
+     "zeitstrafen": 0,
+     "rot": false
+    },
+    {
+     "nr": 96,
+     "name": "Groteguth, Mark",
+     "tore": 0,
+     "tore7": 0,
+     "versuche7": 0,
+     "gelb": false,
+     "zeitstrafen": 0,
+     "rot": false
+    }
+   ],
+   "gast": [
+    {
+     "nr": 1,
+     "name": "Karypidis, Alexios",
+     "tore": 0,
+     "tore7": 0,
+     "versuche7": 0,
+     "gelb": false,
+     "zeitstrafen": 0,
+     "rot": false
+    },
+    {
+     "nr": 2,
+     "name": "Nagendram, Jegatheepan",
+     "tore": 0,
+     "tore7": 0,
+     "versuche7": 0,
+     "gelb": false,
+     "zeitstrafen": 0,
+     "rot": false
+    },
+    {
+     "nr": 4,
+     "name": "Ebenau, Matthias",
+     "tore": 0,
+     "tore7": 0,
+     "versuche7": 1,
+     "gelb": true,
+     "zeitstrafen": 0,
+     "rot": false
+    },
+    {
+     "nr": 11,
+     "name": "Kapell, Benjamin",
+     "tore": 2,
+     "tore7": 0,
+     "versuche7": 1,
+     "gelb": false,
+     "zeitstrafen": 1,
+     "rot": false
+    },
+    {
+     "nr": 13,
+     "name": "Schulz, Raphael",
+     "tore": 5,
+     "tore7": 1,
+     "versuche7": 1,
+     "gelb": false,
+     "zeitstrafen": 0,
+     "rot": false
+    },
+    {
+     "nr": 22,
+     "name": "Solloch, Benedikt",
+     "tore": 6,
+     "tore7": 1,
+     "versuche7": 1,
+     "gelb": false,
+     "zeitstrafen": 0,
+     "rot": false
+    },
+    {
+     "nr": 31,
+     "name": "Rafraf, Ramzi",
+     "tore": 0,
+     "tore7": 0,
+     "versuche7": 0,
+     "gelb": false,
+     "zeitstrafen": 0,
+     "rot": false
+    }
+   ]
+  },
+  "verlauf": [
+   {
+    "seite": "heim",
+    "zeit": "06:12",
+    "stand": "1:0",
+    "ereignis": "7m mit Tor",
+    "nr": 91,
+    "name": "Heil, Mario"
+   },
+   {
+    "seite": "gast",
+    "zeit": "07:00",
+    "stand": "",
+    "ereignis": "Verwarnung",
+    "nr": 4,
+    "name": "Ebenau, Matthias"
+   },
+   {
+    "seite": "heim",
+    "zeit": "07:22",
+    "stand": "2:0",
+    "ereignis": "7m mit Tor",
+    "nr": 91,
+    "name": "Heil, Mario"
+   },
+   {
+    "seite": "gast",
+    "zeit": "08:22",
+    "stand": "2:0",
+    "ereignis": "7m ohne Tor",
+    "nr": 11,
+    "name": "Kapell, Benjamin"
+   },
+   {
+    "seite": "heim",
+    "zeit": "08:41",
+    "stand": "3:0",
+    "ereignis": "Tor",
+    "nr": 91,
+    "name": "Heil, Mario"
+   },
+   {
+    "seite": "heim",
+    "zeit": "09:13",
+    "stand": "",
+    "ereignis": "Verwarnung",
+    "nr": 5,
+    "name": "Grieß, Pascal"
+   },
+   {
+    "seite": "heim",
+    "zeit": "12:16",
+    "stand": "4:0",
+    "ereignis": "Tor",
+    "nr": 4,
+    "name": "Drechsler, Julian"
+   },
+   {
+    "seite": "gast",
+    "zeit": "12:49",
+    "stand": "4:1",
+    "ereignis": "Tor",
+    "nr": 22,
+    "name": "Solloch, Benedikt"
+   },
+   {
+    "seite": "heim",
+    "zeit": "13:15",
+    "stand": "5:1",
+    "ereignis": "Tor",
+    "nr": 91,
+    "name": "Heil, Mario"
+   },
+   {
+    "seite": "heim",
+    "zeit": "14:29",
+    "stand": "6:1",
+    "ereignis": "Tor",
+    "nr": 5,
+    "name": "Grieß, Pascal"
+   },
+   {
+    "seite": "gast",
+    "zeit": "15:03",
+    "stand": "6:2",
+    "ereignis": "Tor",
+    "nr": 22,
+    "name": "Solloch, Benedikt"
+   },
+   {
+    "seite": "",
+    "zeit": "15:43",
+    "stand": "",
+    "ereignis": "Auszeit Gast",
+    "nr": null,
+    "name": ""
+   },
+   {
+    "seite": "heim",
+    "zeit": "15:43",
+    "stand": "7:2",
+    "ereignis": "Tor",
+    "nr": 8,
+    "name": "Marburger, Emil Noel"
+   },
+   {
+    "seite": "heim",
+    "zeit": "16:58",
+    "stand": "",
+    "ereignis": "Verwarnung",
+    "nr": 4,
+    "name": "Drechsler, Julian"
+   },
+   {
+    "seite": "gast",
+    "zeit": "17:42",
+    "stand": "7:3",
+    "ereignis": "Tor",
+    "nr": 11,
+    "name": "Kapell, Benjamin"
+   },
+   {
+    "seite": "heim",
+    "zeit": "19:03",
+    "stand": "8:3",
+    "ereignis": "Tor",
+    "nr": 4,
+    "name": "Drechsler, Julian"
+   },
+   {
+    "seite": "heim",
+    "zeit": "20:08",
+    "stand": "9:3",
+    "ereignis": "Tor",
+    "nr": 91,
+    "name": "Heil, Mario"
+   },
+   {
+    "seite": "heim",
+    "zeit": "22:10",
+    "stand": "10:3",
+    "ereignis": "Tor",
+    "nr": 5,
+    "name": "Grieß, Pascal"
+   },
+   {
+    "seite": "gast",
+    "zeit": "26:04",
+    "stand": "10:4",
+    "ereignis": "Tor",
+    "nr": 22,
+    "name": "Solloch, Benedikt"
+   },
+   {
+    "seite": "heim",
+    "zeit": "26:34",
+    "stand": "11:4",
+    "ereignis": "Tor",
+    "nr": 9,
+    "name": "Bartholomä, Finn"
+   },
+   {
+    "seite": "heim",
+    "zeit": "27:06",
+    "stand": "12:4",
+    "ereignis": "Tor",
+    "nr": 6,
+    "name": "Hadwiger, Christof"
+   },
+   {
+    "seite": "gast",
+    "zeit": "28:48",
+    "stand": "12:5",
+    "ereignis": "7m mit Tor",
+    "nr": 22,
+    "name": "Solloch, Benedikt"
+   },
+   {
+    "seite": "gast",
+    "zeit": "29:56",
+    "stand": "12:6",
+    "ereignis": "Tor",
+    "nr": 13,
+    "name": "Schulz, Raphael"
+   },
+   {
+    "seite": "heim",
+    "zeit": "30:31",
+    "stand": "13:6",
+    "ereignis": "Tor",
+    "nr": 9,
+    "name": "Bartholomä, Finn"
+   },
+   {
+    "seite": "heim",
+    "zeit": "31:16",
+    "stand": "14:6",
+    "ereignis": "Tor",
+    "nr": 91,
+    "name": "Heil, Mario"
+   },
+   {
+    "seite": "heim",
+    "zeit": "32:02",
+    "stand": "15:6",
+    "ereignis": "Tor",
+    "nr": 9,
+    "name": "Bartholomä, Finn"
+   },
+   {
+    "seite": "heim",
+    "zeit": "33:13",
+    "stand": "16:6",
+    "ereignis": "Tor",
+    "nr": 14,
+    "name": "Meckl, Max"
+   },
+   {
+    "seite": "gast",
+    "zeit": "34:35",
+    "stand": "16:7",
+    "ereignis": "Tor",
+    "nr": 13,
+    "name": "Schulz, Raphael"
+   },
+   {
+    "seite": "heim",
+    "zeit": "35:06",
+    "stand": "17:7",
+    "ereignis": "Tor",
+    "nr": 6,
+    "name": "Hadwiger, Christof"
+   },
+   {
+    "seite": "heim",
+    "zeit": "37:42",
+    "stand": "18:7",
+    "ereignis": "7m mit Tor",
+    "nr": 91,
+    "name": "Heil, Mario"
+   },
+   {
+    "seite": "gast",
+    "zeit": "39:01",
+    "stand": "18:7",
+    "ereignis": "7m ohne Tor",
+    "nr": 4,
+    "name": "Ebenau, Matthias"
+   },
+   {
+    "seite": "gast",
+    "zeit": "39:19",
+    "stand": "18:8",
+    "ereignis": "Tor",
+    "nr": 13,
+    "name": "Schulz, Raphael"
+   },
+   {
+    "seite": "heim",
+    "zeit": "39:54",
+    "stand": "19:8",
+    "ereignis": "Tor",
+    "nr": 3,
+    "name": "Drechsler, Luca"
+   },
+   {
+    "seite": "gast",
+    "zeit": "40:57",
+    "stand": "19:9",
+    "ereignis": "7m mit Tor",
+    "nr": 13,
+    "name": "Schulz, Raphael"
+   },
+   {
+    "seite": "heim",
+    "zeit": "44:11",
+    "stand": "20:9",
+    "ereignis": "Tor",
+    "nr": 91,
+    "name": "Heil, Mario"
+   },
+   {
+    "seite": "heim",
+    "zeit": "45:38",
+    "stand": "20:9",
+    "ereignis": "7m ohne Tor",
+    "nr": 3,
+    "name": "Drechsler, Luca"
+   },
+   {
+    "seite": "",
+    "zeit": "45:45",
+    "stand": "",
+    "ereignis": "Auszeit Gast",
+    "nr": null,
+    "name": ""
+   },
+   {
+    "seite": "gast",
+    "zeit": "46:13",
+    "stand": "20:10",
+    "ereignis": "Tor",
+    "nr": 22,
+    "name": "Solloch, Benedikt"
+   },
+   {
+    "seite": "heim",
+    "zeit": "46:42",
+    "stand": "21:10",
+    "ereignis": "Tor",
+    "nr": 5,
+    "name": "Grieß, Pascal"
+   },
+   {
+    "seite": "heim",
+    "zeit": "48:42",
+    "stand": "22:10",
+    "ereignis": "Tor",
+    "nr": 5,
+    "name": "Grieß, Pascal"
+   },
+   {
+    "seite": "heim",
+    "zeit": "49:45",
+    "stand": "",
+    "ereignis": "Verwarnung",
+    "nr": 2,
+    "name": "Sirsch, Julian"
+   },
+   {
+    "seite": "gast",
+    "zeit": "51:20",
+    "stand": "22:11",
+    "ereignis": "Tor",
+    "nr": 22,
+    "name": "Solloch, Benedikt"
+   },
+   {
+    "seite": "heim",
+    "zeit": "53:32",
+    "stand": "23:11",
+    "ereignis": "Tor",
+    "nr": 4,
+    "name": "Drechsler, Julian"
+   },
+   {
+    "seite": "gast",
+    "zeit": "53:32",
+    "stand": "",
+    "ereignis": "2 Minuten",
+    "nr": 11,
+    "name": "Kapell, Benjamin"
+   },
+   {
+    "seite": "heim",
+    "zeit": "54:48",
+    "stand": "24:11",
+    "ereignis": "Tor",
+    "nr": 14,
+    "name": "Meckl, Max"
+   },
+   {
+    "seite": "heim",
+    "zeit": "56:34",
+    "stand": "25:11",
+    "ereignis": "Tor",
+    "nr": 8,
+    "name": "Marburger, Emil Noel"
+   },
+   {
+    "seite": "gast",
+    "zeit": "57:02",
+    "stand": "25:12",
+    "ereignis": "Tor",
+    "nr": 13,
+    "name": "Schulz, Raphael"
+   },
+   {
+    "seite": "heim",
+    "zeit": "57:32",
+    "stand": "26:12",
+    "ereignis": "Tor",
+    "nr": 4,
+    "name": "Drechsler, Julian"
+   },
+   {
+    "seite": "gast",
+    "zeit": "59:01",
+    "stand": "26:13",
+    "ereignis": "Tor",
+    "nr": 11,
+    "name": "Kapell, Benjamin"
+   },
+   {
+    "seite": "heim",
+    "zeit": "59:39",
+    "stand": "27:13",
+    "ereignis": "7m mit Tor",
+    "nr": 20,
+    "name": "Weigand, Nico"
+   }
+  ],
+  "saison": "Offenbach-Hanau 26/27",
+  "gruppe": "492052"
+ },
+ {
   "id": "8259292",
   "status": "genehmigt",
   "nr": "7",
@@ -15026,6 +15660,826 @@
   "gruppe": "492052"
  },
  {
+  "id": "8259322",
+  "status": "genehmigt",
+  "nr": "54",
+  "datum": "2026-11-29",
+  "zeit": "16:00",
+  "ort": "Sporthalle Spitzenweg Großauheim",
+  "heim": "HSG Preagberg III",
+  "gast": "TV Wächtersbach II",
+  "tore_heim": 24,
+  "tore_gast": 31,
+  "hz_heim": 12,
+  "hz_gast": 13,
+  "spieler": {
+   "heim": [
+    {
+     "nr": 2,
+     "name": "Horch, Mario",
+     "tore": 5,
+     "tore7": 0,
+     "versuche7": 1,
+     "gelb": false,
+     "zeitstrafen": 0,
+     "rot": false
+    },
+    {
+     "nr": 3,
+     "name": "Meyer, Matthias",
+     "tore": 2,
+     "tore7": 0,
+     "versuche7": 0,
+     "gelb": false,
+     "zeitstrafen": 0,
+     "rot": false
+    },
+    {
+     "nr": 4,
+     "name": "Bauer, Philipp",
+     "tore": 2,
+     "tore7": 0,
+     "versuche7": 0,
+     "gelb": false,
+     "zeitstrafen": 0,
+     "rot": false
+    },
+    {
+     "nr": 5,
+     "name": "Heck, Maximilian",
+     "tore": 1,
+     "tore7": 0,
+     "versuche7": 0,
+     "gelb": false,
+     "zeitstrafen": 0,
+     "rot": false
+    },
+    {
+     "nr": 7,
+     "name": "Höfels, Christian",
+     "tore": 4,
+     "tore7": 0,
+     "versuche7": 0,
+     "gelb": false,
+     "zeitstrafen": 0,
+     "rot": false
+    },
+    {
+     "nr": 8,
+     "name": "Özbilge, Umut Galip",
+     "tore": 0,
+     "tore7": 0,
+     "versuche7": 0,
+     "gelb": false,
+     "zeitstrafen": 0,
+     "rot": false
+    },
+    {
+     "nr": 9,
+     "name": "Gundelwein, Lennox",
+     "tore": 0,
+     "tore7": 0,
+     "versuche7": 0,
+     "gelb": false,
+     "zeitstrafen": 0,
+     "rot": false
+    },
+    {
+     "nr": 10,
+     "name": "Wolf, Florian",
+     "tore": 2,
+     "tore7": 0,
+     "versuche7": 0,
+     "gelb": false,
+     "zeitstrafen": 0,
+     "rot": false
+    },
+    {
+     "nr": 11,
+     "name": "Hamburger, Merlin",
+     "tore": 5,
+     "tore7": 1,
+     "versuche7": 2,
+     "gelb": false,
+     "zeitstrafen": 0,
+     "rot": false
+    },
+    {
+     "nr": 16,
+     "name": "Hombach, Tobias",
+     "tore": 0,
+     "tore7": 0,
+     "versuche7": 0,
+     "gelb": false,
+     "zeitstrafen": 0,
+     "rot": false
+    },
+    {
+     "nr": 17,
+     "name": "Seegräber, Andre",
+     "tore": 2,
+     "tore7": 0,
+     "versuche7": 0,
+     "gelb": false,
+     "zeitstrafen": 0,
+     "rot": false
+    },
+    {
+     "nr": 20,
+     "name": "Guth, Andreas",
+     "tore": 1,
+     "tore7": 0,
+     "versuche7": 0,
+     "gelb": false,
+     "zeitstrafen": 0,
+     "rot": false
+    },
+    {
+     "nr": 25,
+     "name": "Thon, Björn",
+     "tore": 0,
+     "tore7": 0,
+     "versuche7": 0,
+     "gelb": false,
+     "zeitstrafen": 0,
+     "rot": false
+    }
+   ],
+   "gast": [
+    {
+     "nr": 2,
+     "name": "Grüll, Nils",
+     "tore": 2,
+     "tore7": 0,
+     "versuche7": 0,
+     "gelb": false,
+     "zeitstrafen": 0,
+     "rot": false
+    },
+    {
+     "nr": 4,
+     "name": "Jacobsen, Ian",
+     "tore": 5,
+     "tore7": 0,
+     "versuche7": 0,
+     "gelb": false,
+     "zeitstrafen": 1,
+     "rot": false
+    },
+    {
+     "nr": 5,
+     "name": "Appl, Martin",
+     "tore": 6,
+     "tore7": 0,
+     "versuche7": 0,
+     "gelb": true,
+     "zeitstrafen": 1,
+     "rot": false
+    },
+    {
+     "nr": 8,
+     "name": "Lorbach, Eike",
+     "tore": 0,
+     "tore7": 0,
+     "versuche7": 0,
+     "gelb": false,
+     "zeitstrafen": 0,
+     "rot": false
+    },
+    {
+     "nr": 9,
+     "name": "Rieger, Rene",
+     "tore": 3,
+     "tore7": 0,
+     "versuche7": 1,
+     "gelb": false,
+     "zeitstrafen": 1,
+     "rot": false
+    },
+    {
+     "nr": 11,
+     "name": "Dullaart, Jonas",
+     "tore": 0,
+     "tore7": 0,
+     "versuche7": 0,
+     "gelb": false,
+     "zeitstrafen": 1,
+     "rot": false
+    },
+    {
+     "nr": 13,
+     "name": "Rodewald, Lars",
+     "tore": 5,
+     "tore7": 0,
+     "versuche7": 0,
+     "gelb": false,
+     "zeitstrafen": 0,
+     "rot": false
+    },
+    {
+     "nr": 14,
+     "name": "Morina, Dren",
+     "tore": 5,
+     "tore7": 1,
+     "versuche7": 1,
+     "gelb": false,
+     "zeitstrafen": 0,
+     "rot": false
+    },
+    {
+     "nr": 16,
+     "name": "Klinger, Patric",
+     "tore": 0,
+     "tore7": 0,
+     "versuche7": 0,
+     "gelb": false,
+     "zeitstrafen": 0,
+     "rot": false
+    },
+    {
+     "nr": 22,
+     "name": "Hellwig, Kai",
+     "tore": 0,
+     "tore7": 0,
+     "versuche7": 0,
+     "gelb": false,
+     "zeitstrafen": 0,
+     "rot": false
+    },
+    {
+     "nr": 23,
+     "name": "Nickels, Jonathan",
+     "tore": 0,
+     "tore7": 0,
+     "versuche7": 0,
+     "gelb": false,
+     "zeitstrafen": 0,
+     "rot": false
+    },
+    {
+     "nr": 27,
+     "name": "Lehmann, Justin",
+     "tore": 5,
+     "tore7": 0,
+     "versuche7": 1,
+     "gelb": false,
+     "zeitstrafen": 0,
+     "rot": false
+    },
+    {
+     "nr": 33,
+     "name": "Storck, Julian",
+     "tore": 0,
+     "tore7": 0,
+     "versuche7": 0,
+     "gelb": false,
+     "zeitstrafen": 0,
+     "rot": false
+    }
+   ]
+  },
+  "verlauf": [
+   {
+    "seite": "gast",
+    "zeit": "00:26",
+    "stand": "0:1",
+    "ereignis": "Tor",
+    "nr": 5,
+    "name": "Appl, Martin"
+   },
+   {
+    "seite": "heim",
+    "zeit": "00:54",
+    "stand": "1:1",
+    "ereignis": "Tor",
+    "nr": 7,
+    "name": "Höfels, Christian"
+   },
+   {
+    "seite": "gast",
+    "zeit": "01:32",
+    "stand": "1:2",
+    "ereignis": "Tor",
+    "nr": 27,
+    "name": "Lehmann, Justin"
+   },
+   {
+    "seite": "heim",
+    "zeit": "02:48",
+    "stand": "2:2",
+    "ereignis": "Tor",
+    "nr": 4,
+    "name": "Bauer, Philipp"
+   },
+   {
+    "seite": "gast",
+    "zeit": "03:57",
+    "stand": "2:3",
+    "ereignis": "Tor",
+    "nr": 5,
+    "name": "Appl, Martin"
+   },
+   {
+    "seite": "gast",
+    "zeit": "04:12",
+    "stand": "",
+    "ereignis": "Verwarnung",
+    "nr": 5,
+    "name": "Appl, Martin"
+   },
+   {
+    "seite": "gast",
+    "zeit": "05:04",
+    "stand": "2:4",
+    "ereignis": "Tor",
+    "nr": 27,
+    "name": "Lehmann, Justin"
+   },
+   {
+    "seite": "gast",
+    "zeit": "05:50",
+    "stand": "2:5",
+    "ereignis": "Tor",
+    "nr": 4,
+    "name": "Jacobsen, Ian"
+   },
+   {
+    "seite": "heim",
+    "zeit": "06:34",
+    "stand": "2:5",
+    "ereignis": "7m ohne Tor",
+    "nr": 2,
+    "name": "Horch, Mario"
+   },
+   {
+    "seite": "heim",
+    "zeit": "08:20",
+    "stand": "3:5",
+    "ereignis": "Tor",
+    "nr": 4,
+    "name": "Bauer, Philipp"
+   },
+   {
+    "seite": "gast",
+    "zeit": "09:00",
+    "stand": "3:5",
+    "ereignis": "7m ohne Tor",
+    "nr": 9,
+    "name": "Rieger, Rene"
+   },
+   {
+    "seite": "gast",
+    "zeit": "09:11",
+    "stand": "3:6",
+    "ereignis": "Tor",
+    "nr": 9,
+    "name": "Rieger, Rene"
+   },
+   {
+    "seite": "gast",
+    "zeit": "10:03",
+    "stand": "3:7",
+    "ereignis": "Tor",
+    "nr": 27,
+    "name": "Lehmann, Justin"
+   },
+   {
+    "seite": "heim",
+    "zeit": "10:30",
+    "stand": "4:7",
+    "ereignis": "Tor",
+    "nr": 10,
+    "name": "Wolf, Florian"
+   },
+   {
+    "seite": "heim",
+    "zeit": "11:57",
+    "stand": "5:7",
+    "ereignis": "Tor",
+    "nr": 11,
+    "name": "Hamburger, Merlin"
+   },
+   {
+    "seite": "heim",
+    "zeit": "14:35",
+    "stand": "6:7",
+    "ereignis": "Tor",
+    "nr": 20,
+    "name": "Guth, Andreas"
+   },
+   {
+    "seite": "gast",
+    "zeit": "14:53",
+    "stand": "6:8",
+    "ereignis": "7m mit Tor",
+    "nr": 14,
+    "name": "Morina, Dren"
+   },
+   {
+    "seite": "gast",
+    "zeit": "16:19",
+    "stand": "",
+    "ereignis": "2 Minuten",
+    "nr": 4,
+    "name": "Jacobsen, Ian"
+   },
+   {
+    "seite": "heim",
+    "zeit": "16:39",
+    "stand": "7:8",
+    "ereignis": "Tor",
+    "nr": 11,
+    "name": "Hamburger, Merlin"
+   },
+   {
+    "seite": "gast",
+    "zeit": "17:06",
+    "stand": "",
+    "ereignis": "2 Minuten",
+    "nr": 5,
+    "name": "Appl, Martin"
+   },
+   {
+    "seite": "",
+    "zeit": "19:18",
+    "stand": "",
+    "ereignis": "Auszeit Gast",
+    "nr": null,
+    "name": ""
+   },
+   {
+    "seite": "heim",
+    "zeit": "20:15",
+    "stand": "8:8",
+    "ereignis": "Tor",
+    "nr": 7,
+    "name": "Höfels, Christian"
+   },
+   {
+    "seite": "heim",
+    "zeit": "22:19",
+    "stand": "9:8",
+    "ereignis": "Tor",
+    "nr": 2,
+    "name": "Horch, Mario"
+   },
+   {
+    "seite": "gast",
+    "zeit": "22:45",
+    "stand": "9:9",
+    "ereignis": "Tor",
+    "nr": 2,
+    "name": "Grüll, Nils"
+   },
+   {
+    "seite": "gast",
+    "zeit": "23:32",
+    "stand": "9:10",
+    "ereignis": "Tor",
+    "nr": 14,
+    "name": "Morina, Dren"
+   },
+   {
+    "seite": "heim",
+    "zeit": "23:46",
+    "stand": "10:10",
+    "ereignis": "Tor",
+    "nr": 17,
+    "name": "Seegräber, Andre"
+   },
+   {
+    "seite": "heim",
+    "zeit": "24:19",
+    "stand": "11:10",
+    "ereignis": "Tor",
+    "nr": 17,
+    "name": "Seegräber, Andre"
+   },
+   {
+    "seite": "gast",
+    "zeit": "25:24",
+    "stand": "11:11",
+    "ereignis": "Tor",
+    "nr": 5,
+    "name": "Appl, Martin"
+   },
+   {
+    "seite": "heim",
+    "zeit": "25:48",
+    "stand": "12:11",
+    "ereignis": "Tor",
+    "nr": 7,
+    "name": "Höfels, Christian"
+   },
+   {
+    "seite": "gast",
+    "zeit": "27:37",
+    "stand": "12:12",
+    "ereignis": "Tor",
+    "nr": 13,
+    "name": "Rodewald, Lars"
+   },
+   {
+    "seite": "gast",
+    "zeit": "28:41",
+    "stand": "12:13",
+    "ereignis": "Tor",
+    "nr": 13,
+    "name": "Rodewald, Lars"
+   },
+   {
+    "seite": "gast",
+    "zeit": "29:56",
+    "stand": "",
+    "ereignis": "2 Minuten",
+    "nr": 11,
+    "name": "Dullaart, Jonas"
+   },
+   {
+    "seite": "heim",
+    "zeit": "30:34",
+    "stand": "13:13",
+    "ereignis": "Tor",
+    "nr": 2,
+    "name": "Horch, Mario"
+   },
+   {
+    "seite": "heim",
+    "zeit": "31:54",
+    "stand": "14:13",
+    "ereignis": "Tor",
+    "nr": 2,
+    "name": "Horch, Mario"
+   },
+   {
+    "seite": "gast",
+    "zeit": "32:27",
+    "stand": "14:14",
+    "ereignis": "Tor",
+    "nr": 5,
+    "name": "Appl, Martin"
+   },
+   {
+    "seite": "gast",
+    "zeit": "33:07",
+    "stand": "14:15",
+    "ereignis": "Tor",
+    "nr": 14,
+    "name": "Morina, Dren"
+   },
+   {
+    "seite": "gast",
+    "zeit": "34:26",
+    "stand": "14:16",
+    "ereignis": "Tor",
+    "nr": 14,
+    "name": "Morina, Dren"
+   },
+   {
+    "seite": "heim",
+    "zeit": "35:00",
+    "stand": "15:16",
+    "ereignis": "Tor",
+    "nr": 7,
+    "name": "Höfels, Christian"
+   },
+   {
+    "seite": "gast",
+    "zeit": "35:36",
+    "stand": "15:17",
+    "ereignis": "Tor",
+    "nr": 27,
+    "name": "Lehmann, Justin"
+   },
+   {
+    "seite": "gast",
+    "zeit": "36:23",
+    "stand": "15:18",
+    "ereignis": "Tor",
+    "nr": 27,
+    "name": "Lehmann, Justin"
+   },
+   {
+    "seite": "gast",
+    "zeit": "38:35",
+    "stand": "15:19",
+    "ereignis": "Tor",
+    "nr": 2,
+    "name": "Grüll, Nils"
+   },
+   {
+    "seite": "gast",
+    "zeit": "38:47",
+    "stand": "",
+    "ereignis": "2 Minuten",
+    "nr": 9,
+    "name": "Rieger, Rene"
+   },
+   {
+    "seite": "heim",
+    "zeit": "38:53",
+    "stand": "15:19",
+    "ereignis": "7m ohne Tor",
+    "nr": 11,
+    "name": "Hamburger, Merlin"
+   },
+   {
+    "seite": "gast",
+    "zeit": "43:37",
+    "stand": "15:20",
+    "ereignis": "Tor",
+    "nr": 14,
+    "name": "Morina, Dren"
+   },
+   {
+    "seite": "heim",
+    "zeit": "44:01",
+    "stand": "16:20",
+    "ereignis": "Tor",
+    "nr": 11,
+    "name": "Hamburger, Merlin"
+   },
+   {
+    "seite": "gast",
+    "zeit": "47:08",
+    "stand": "16:20",
+    "ereignis": "7m ohne Tor",
+    "nr": 27,
+    "name": "Lehmann, Justin"
+   },
+   {
+    "seite": "gast",
+    "zeit": "47:35",
+    "stand": "16:21",
+    "ereignis": "Tor",
+    "nr": 4,
+    "name": "Jacobsen, Ian"
+   },
+   {
+    "seite": "heim",
+    "zeit": "48:06",
+    "stand": "17:21",
+    "ereignis": "Tor",
+    "nr": 3,
+    "name": "Meyer, Matthias"
+   },
+   {
+    "seite": "gast",
+    "zeit": "48:46",
+    "stand": "17:22",
+    "ereignis": "Tor",
+    "nr": 5,
+    "name": "Appl, Martin"
+   },
+   {
+    "seite": "heim",
+    "zeit": "49:09",
+    "stand": "18:22",
+    "ereignis": "Tor",
+    "nr": 2,
+    "name": "Horch, Mario"
+   },
+   {
+    "seite": "gast",
+    "zeit": "49:19",
+    "stand": "18:23",
+    "ereignis": "Tor",
+    "nr": 4,
+    "name": "Jacobsen, Ian"
+   },
+   {
+    "seite": "",
+    "zeit": "49:54",
+    "stand": "",
+    "ereignis": "Auszeit Heim",
+    "nr": null,
+    "name": ""
+   },
+   {
+    "seite": "gast",
+    "zeit": "50:26",
+    "stand": "18:24",
+    "ereignis": "Tor",
+    "nr": 5,
+    "name": "Appl, Martin"
+   },
+   {
+    "seite": "gast",
+    "zeit": "52:30",
+    "stand": "18:25",
+    "ereignis": "Tor",
+    "nr": 13,
+    "name": "Rodewald, Lars"
+   },
+   {
+    "seite": "heim",
+    "zeit": "53:25",
+    "stand": "19:25",
+    "ereignis": "Tor",
+    "nr": 10,
+    "name": "Wolf, Florian"
+   },
+   {
+    "seite": "gast",
+    "zeit": "53:43",
+    "stand": "19:26",
+    "ereignis": "Tor",
+    "nr": 13,
+    "name": "Rodewald, Lars"
+   },
+   {
+    "seite": "heim",
+    "zeit": "54:12",
+    "stand": "20:26",
+    "ereignis": "7m mit Tor",
+    "nr": 11,
+    "name": "Hamburger, Merlin"
+   },
+   {
+    "seite": "",
+    "zeit": "54:30",
+    "stand": "",
+    "ereignis": "Auszeit Gast",
+    "nr": null,
+    "name": ""
+   },
+   {
+    "seite": "gast",
+    "zeit": "55:03",
+    "stand": "20:27",
+    "ereignis": "Tor",
+    "nr": 9,
+    "name": "Rieger, Rene"
+   },
+   {
+    "seite": "heim",
+    "zeit": "55:17",
+    "stand": "21:27",
+    "ereignis": "Tor",
+    "nr": 3,
+    "name": "Meyer, Matthias"
+   },
+   {
+    "seite": "gast",
+    "zeit": "55:49",
+    "stand": "21:28",
+    "ereignis": "Tor",
+    "nr": 4,
+    "name": "Jacobsen, Ian"
+   },
+   {
+    "seite": "gast",
+    "zeit": "57:01",
+    "stand": "21:29",
+    "ereignis": "Tor",
+    "nr": 13,
+    "name": "Rodewald, Lars"
+   },
+   {
+    "seite": "heim",
+    "zeit": "57:13",
+    "stand": "22:29",
+    "ereignis": "Tor",
+    "nr": 2,
+    "name": "Horch, Mario"
+   },
+   {
+    "seite": "heim",
+    "zeit": "58:23",
+    "stand": "23:29",
+    "ereignis": "Tor",
+    "nr": 11,
+    "name": "Hamburger, Merlin"
+   },
+   {
+    "seite": "gast",
+    "zeit": "59:36",
+    "stand": "23:30",
+    "ereignis": "Tor",
+    "nr": 9,
+    "name": "Rieger, Rene"
+   },
+   {
+    "seite": "heim",
+    "zeit": "59:43",
+    "stand": "24:30",
+    "ereignis": "Tor",
+    "nr": 5,
+    "name": "Heck, Maximilian"
+   },
+   {
+    "seite": "gast",
+    "zeit": "59:56",
+    "stand": "24:31",
+    "ereignis": "Tor",
+    "nr": 4,
+    "name": "Jacobsen, Ian"
+   }
+  ],
+  "saison": "Offenbach-Hanau 26/27",
+  "gruppe": "492052"
+ },
+ {
   "id": "8259325",
   "status": "genehmigt",
   "nr": "21",
@@ -23508,6 +24962,976 @@
   "gruppe": "492052"
  },
  {
+  "id": "8259359",
+  "status": "genehmigt",
+  "nr": "53",
+  "datum": "2026-11-28",
+  "zeit": "20:00",
+  "ort": "Dreispitzhalle",
+  "heim": "SG Bruchköbel III",
+  "gast": "TV Langenselbold III",
+  "tore_heim": 39,
+  "tore_gast": 31,
+  "hz_heim": 22,
+  "hz_gast": 13,
+  "spieler": {
+   "heim": [
+    {
+     "nr": 1,
+     "name": "Wiesner, Luca",
+     "tore": 0,
+     "tore7": 0,
+     "versuche7": 0,
+     "gelb": false,
+     "zeitstrafen": 0,
+     "rot": false
+    },
+    {
+     "nr": 4,
+     "name": "Kroß, Jonathan",
+     "tore": 0,
+     "tore7": 0,
+     "versuche7": 0,
+     "gelb": false,
+     "zeitstrafen": 0,
+     "rot": false
+    },
+    {
+     "nr": 5,
+     "name": "Köhler, Nico",
+     "tore": 5,
+     "tore7": 0,
+     "versuche7": 0,
+     "gelb": false,
+     "zeitstrafen": 0,
+     "rot": false
+    },
+    {
+     "nr": 8,
+     "name": "Gjerrud, Lasse",
+     "tore": 2,
+     "tore7": 0,
+     "versuche7": 0,
+     "gelb": false,
+     "zeitstrafen": 0,
+     "rot": false
+    },
+    {
+     "nr": 9,
+     "name": "Meininger, Andreas",
+     "tore": 1,
+     "tore7": 0,
+     "versuche7": 0,
+     "gelb": false,
+     "zeitstrafen": 0,
+     "rot": false
+    },
+    {
+     "nr": 11,
+     "name": "Jänsch, Jonas",
+     "tore": 8,
+     "tore7": 0,
+     "versuche7": 0,
+     "gelb": true,
+     "zeitstrafen": 0,
+     "rot": false
+    },
+    {
+     "nr": 12,
+     "name": "Bender, Joshua",
+     "tore": 1,
+     "tore7": 0,
+     "versuche7": 0,
+     "gelb": false,
+     "zeitstrafen": 0,
+     "rot": false
+    },
+    {
+     "nr": 15,
+     "name": "Demuth, Torben",
+     "tore": 12,
+     "tore7": 2,
+     "versuche7": 4,
+     "gelb": false,
+     "zeitstrafen": 0,
+     "rot": false
+    },
+    {
+     "nr": 21,
+     "name": "Gutting, Jonas",
+     "tore": 0,
+     "tore7": 0,
+     "versuche7": 0,
+     "gelb": false,
+     "zeitstrafen": 0,
+     "rot": false
+    },
+    {
+     "nr": 24,
+     "name": "Plaum, Fabian",
+     "tore": 1,
+     "tore7": 0,
+     "versuche7": 0,
+     "gelb": false,
+     "zeitstrafen": 1,
+     "rot": false
+    },
+    {
+     "nr": 26,
+     "name": "Vogt, Niklas",
+     "tore": 4,
+     "tore7": 0,
+     "versuche7": 0,
+     "gelb": false,
+     "zeitstrafen": 0,
+     "rot": false
+    },
+    {
+     "nr": 27,
+     "name": "Jänsch, Marvin",
+     "tore": 0,
+     "tore7": 0,
+     "versuche7": 0,
+     "gelb": false,
+     "zeitstrafen": 0,
+     "rot": false
+    },
+    {
+     "nr": 33,
+     "name": "Dadamo, Giovanni",
+     "tore": 0,
+     "tore7": 0,
+     "versuche7": 0,
+     "gelb": false,
+     "zeitstrafen": 0,
+     "rot": false
+    },
+    {
+     "nr": 44,
+     "name": "Scheerer, Lukas",
+     "tore": 5,
+     "tore7": 0,
+     "versuche7": 0,
+     "gelb": false,
+     "zeitstrafen": 0,
+     "rot": false
+    }
+   ],
+   "gast": [
+    {
+     "nr": 2,
+     "name": "Künzel, Micha",
+     "tore": 3,
+     "tore7": 0,
+     "versuche7": 0,
+     "gelb": false,
+     "zeitstrafen": 0,
+     "rot": false
+    },
+    {
+     "nr": 3,
+     "name": "Sczeburek, Thorsten",
+     "tore": 0,
+     "tore7": 0,
+     "versuche7": 0,
+     "gelb": false,
+     "zeitstrafen": 0,
+     "rot": false
+    },
+    {
+     "nr": 5,
+     "name": "Hofacker, Niels",
+     "tore": 7,
+     "tore7": 0,
+     "versuche7": 0,
+     "gelb": false,
+     "zeitstrafen": 0,
+     "rot": false
+    },
+    {
+     "nr": 10,
+     "name": "Brunner, Thomas",
+     "tore": 1,
+     "tore7": 0,
+     "versuche7": 0,
+     "gelb": false,
+     "zeitstrafen": 0,
+     "rot": false
+    },
+    {
+     "nr": 12,
+     "name": "Leppin, Daniel",
+     "tore": 0,
+     "tore7": 0,
+     "versuche7": 0,
+     "gelb": false,
+     "zeitstrafen": 0,
+     "rot": false
+    },
+    {
+     "nr": 13,
+     "name": "Miller, Jan",
+     "tore": 1,
+     "tore7": 0,
+     "versuche7": 0,
+     "gelb": true,
+     "zeitstrafen": 0,
+     "rot": false
+    },
+    {
+     "nr": 20,
+     "name": "Habenstein, Gerd",
+     "tore": 0,
+     "tore7": 0,
+     "versuche7": 0,
+     "gelb": false,
+     "zeitstrafen": 0,
+     "rot": false
+    },
+    {
+     "nr": 21,
+     "name": "Weingärtner, Manuel",
+     "tore": 2,
+     "tore7": 0,
+     "versuche7": 0,
+     "gelb": true,
+     "zeitstrafen": 3,
+     "rot": true
+    },
+    {
+     "nr": 23,
+     "name": "Schneider, Matthias",
+     "tore": 2,
+     "tore7": 0,
+     "versuche7": 0,
+     "gelb": false,
+     "zeitstrafen": 0,
+     "rot": false
+    },
+    {
+     "nr": 81,
+     "name": "Schäfer, Björn",
+     "tore": 0,
+     "tore7": 0,
+     "versuche7": 0,
+     "gelb": false,
+     "zeitstrafen": 1,
+     "rot": false
+    },
+    {
+     "nr": 82,
+     "name": "Holinej, Dennis",
+     "tore": 15,
+     "tore7": 0,
+     "versuche7": 0,
+     "gelb": false,
+     "zeitstrafen": 1,
+     "rot": false
+    }
+   ]
+  },
+  "verlauf": [
+   {
+    "seite": "gast",
+    "zeit": "01:46",
+    "stand": "0:1",
+    "ereignis": "Tor",
+    "nr": 82,
+    "name": "Holinej, Dennis"
+   },
+   {
+    "seite": "gast",
+    "zeit": "02:10",
+    "stand": "0:2",
+    "ereignis": "Tor",
+    "nr": 5,
+    "name": "Hofacker, Niels"
+   },
+   {
+    "seite": "heim",
+    "zeit": "02:30",
+    "stand": "1:2",
+    "ereignis": "Tor",
+    "nr": 44,
+    "name": "Scheerer, Lukas"
+   },
+   {
+    "seite": "gast",
+    "zeit": "03:47",
+    "stand": "1:3",
+    "ereignis": "Tor",
+    "nr": 82,
+    "name": "Holinej, Dennis"
+   },
+   {
+    "seite": "heim",
+    "zeit": "04:19",
+    "stand": "2:3",
+    "ereignis": "Tor",
+    "nr": 15,
+    "name": "Demuth, Torben"
+   },
+   {
+    "seite": "heim",
+    "zeit": "05:36",
+    "stand": "3:3",
+    "ereignis": "Tor",
+    "nr": 26,
+    "name": "Vogt, Niklas"
+   },
+   {
+    "seite": "heim",
+    "zeit": "06:01",
+    "stand": "4:3",
+    "ereignis": "Tor",
+    "nr": 11,
+    "name": "Jänsch, Jonas"
+   },
+   {
+    "seite": "gast",
+    "zeit": "06:31",
+    "stand": "4:4",
+    "ereignis": "Tor",
+    "nr": 82,
+    "name": "Holinej, Dennis"
+   },
+   {
+    "seite": "heim",
+    "zeit": "06:39",
+    "stand": "5:4",
+    "ereignis": "Tor",
+    "nr": 15,
+    "name": "Demuth, Torben"
+   },
+   {
+    "seite": "heim",
+    "zeit": "07:12",
+    "stand": "6:4",
+    "ereignis": "Tor",
+    "nr": 11,
+    "name": "Jänsch, Jonas"
+   },
+   {
+    "seite": "heim",
+    "zeit": "07:51",
+    "stand": "7:4",
+    "ereignis": "Tor",
+    "nr": 26,
+    "name": "Vogt, Niklas"
+   },
+   {
+    "seite": "gast",
+    "zeit": "09:15",
+    "stand": "",
+    "ereignis": "Verwarnung",
+    "nr": 13,
+    "name": "Miller, Jan"
+   },
+   {
+    "seite": "heim",
+    "zeit": "09:38",
+    "stand": "8:4",
+    "ereignis": "Tor",
+    "nr": 11,
+    "name": "Jänsch, Jonas"
+   },
+   {
+    "seite": "",
+    "zeit": "09:51",
+    "stand": "",
+    "ereignis": "Auszeit Gast",
+    "nr": null,
+    "name": ""
+   },
+   {
+    "seite": "heim",
+    "zeit": "10:56",
+    "stand": "9:4",
+    "ereignis": "Tor",
+    "nr": 44,
+    "name": "Scheerer, Lukas"
+   },
+   {
+    "seite": "gast",
+    "zeit": "11:24",
+    "stand": "9:5",
+    "ereignis": "Tor",
+    "nr": 82,
+    "name": "Holinej, Dennis"
+   },
+   {
+    "seite": "heim",
+    "zeit": "12:20",
+    "stand": "10:5",
+    "ereignis": "Tor",
+    "nr": 44,
+    "name": "Scheerer, Lukas"
+   },
+   {
+    "seite": "gast",
+    "zeit": "13:21",
+    "stand": "",
+    "ereignis": "Verwarnung",
+    "nr": 21,
+    "name": "Weingärtner, Manuel"
+   },
+   {
+    "seite": "heim",
+    "zeit": "13:25",
+    "stand": "11:5",
+    "ereignis": "Tor",
+    "nr": 15,
+    "name": "Demuth, Torben"
+   },
+   {
+    "seite": "gast",
+    "zeit": "14:35",
+    "stand": "11:6",
+    "ereignis": "Tor",
+    "nr": 5,
+    "name": "Hofacker, Niels"
+   },
+   {
+    "seite": "heim",
+    "zeit": "15:10",
+    "stand": "12:6",
+    "ereignis": "Tor",
+    "nr": 9,
+    "name": "Meininger, Andreas"
+   },
+   {
+    "seite": "heim",
+    "zeit": "16:08",
+    "stand": "13:6",
+    "ereignis": "7m mit Tor",
+    "nr": 15,
+    "name": "Demuth, Torben"
+   },
+   {
+    "seite": "heim",
+    "zeit": "16:51",
+    "stand": "14:6",
+    "ereignis": "Tor",
+    "nr": 8,
+    "name": "Gjerrud, Lasse"
+   },
+   {
+    "seite": "gast",
+    "zeit": "17:39",
+    "stand": "14:7",
+    "ereignis": "Tor",
+    "nr": 2,
+    "name": "Künzel, Micha"
+   },
+   {
+    "seite": "heim",
+    "zeit": "18:14",
+    "stand": "15:7",
+    "ereignis": "Tor",
+    "nr": 15,
+    "name": "Demuth, Torben"
+   },
+   {
+    "seite": "heim",
+    "zeit": "18:36",
+    "stand": "16:7",
+    "ereignis": "Tor",
+    "nr": 5,
+    "name": "Köhler, Nico"
+   },
+   {
+    "seite": "heim",
+    "zeit": "20:06",
+    "stand": "17:7",
+    "ereignis": "Tor",
+    "nr": 44,
+    "name": "Scheerer, Lukas"
+   },
+   {
+    "seite": "gast",
+    "zeit": "21:09",
+    "stand": "17:8",
+    "ereignis": "Tor",
+    "nr": 5,
+    "name": "Hofacker, Niels"
+   },
+   {
+    "seite": "heim",
+    "zeit": "21:20",
+    "stand": "18:8",
+    "ereignis": "Tor",
+    "nr": 5,
+    "name": "Köhler, Nico"
+   },
+   {
+    "seite": "gast",
+    "zeit": "22:48",
+    "stand": "18:9",
+    "ereignis": "Tor",
+    "nr": 82,
+    "name": "Holinej, Dennis"
+   },
+   {
+    "seite": "heim",
+    "zeit": "23:14",
+    "stand": "19:9",
+    "ereignis": "Tor",
+    "nr": 15,
+    "name": "Demuth, Torben"
+   },
+   {
+    "seite": "gast",
+    "zeit": "24:25",
+    "stand": "19:10",
+    "ereignis": "Tor",
+    "nr": 82,
+    "name": "Holinej, Dennis"
+   },
+   {
+    "seite": "heim",
+    "zeit": "25:08",
+    "stand": "19:10",
+    "ereignis": "7m ohne Tor",
+    "nr": 15,
+    "name": "Demuth, Torben"
+   },
+   {
+    "seite": "gast",
+    "zeit": "25:52",
+    "stand": "19:11",
+    "ereignis": "Tor",
+    "nr": 82,
+    "name": "Holinej, Dennis"
+   },
+   {
+    "seite": "heim",
+    "zeit": "26:15",
+    "stand": "20:11",
+    "ereignis": "Tor",
+    "nr": 15,
+    "name": "Demuth, Torben"
+   },
+   {
+    "seite": "gast",
+    "zeit": "26:37",
+    "stand": "20:12",
+    "ereignis": "Tor",
+    "nr": 13,
+    "name": "Miller, Jan"
+   },
+   {
+    "seite": "",
+    "zeit": "27:34",
+    "stand": "",
+    "ereignis": "Auszeit Heim",
+    "nr": null,
+    "name": ""
+   },
+   {
+    "seite": "heim",
+    "zeit": "27:54",
+    "stand": "21:12",
+    "ereignis": "Tor",
+    "nr": 15,
+    "name": "Demuth, Torben"
+   },
+   {
+    "seite": "heim",
+    "zeit": "28:17",
+    "stand": "22:12",
+    "ereignis": "Tor",
+    "nr": 24,
+    "name": "Plaum, Fabian"
+   },
+   {
+    "seite": "gast",
+    "zeit": "28:50",
+    "stand": "22:13",
+    "ereignis": "Tor",
+    "nr": 82,
+    "name": "Holinej, Dennis"
+   },
+   {
+    "seite": "gast",
+    "zeit": "31:25",
+    "stand": "",
+    "ereignis": "2 Minuten",
+    "nr": 21,
+    "name": "Weingärtner, Manuel"
+   },
+   {
+    "seite": "heim",
+    "zeit": "31:25",
+    "stand": "23:13",
+    "ereignis": "7m mit Tor",
+    "nr": 15,
+    "name": "Demuth, Torben"
+   },
+   {
+    "seite": "heim",
+    "zeit": "31:59",
+    "stand": "24:13",
+    "ereignis": "Tor",
+    "nr": 11,
+    "name": "Jänsch, Jonas"
+   },
+   {
+    "seite": "gast",
+    "zeit": "32:40",
+    "stand": "24:14",
+    "ereignis": "Tor",
+    "nr": 82,
+    "name": "Holinej, Dennis"
+   },
+   {
+    "seite": "gast",
+    "zeit": "33:11",
+    "stand": "24:15",
+    "ereignis": "Tor",
+    "nr": 82,
+    "name": "Holinej, Dennis"
+   },
+   {
+    "seite": "heim",
+    "zeit": "33:19",
+    "stand": "25:15",
+    "ereignis": "Tor",
+    "nr": 44,
+    "name": "Scheerer, Lukas"
+   },
+   {
+    "seite": "heim",
+    "zeit": "34:06",
+    "stand": "26:15",
+    "ereignis": "Tor",
+    "nr": 15,
+    "name": "Demuth, Torben"
+   },
+   {
+    "seite": "gast",
+    "zeit": "34:33",
+    "stand": "26:16",
+    "ereignis": "Tor",
+    "nr": 10,
+    "name": "Brunner, Thomas"
+   },
+   {
+    "seite": "gast",
+    "zeit": "35:38",
+    "stand": "",
+    "ereignis": "2 Minuten",
+    "nr": 21,
+    "name": "Weingärtner, Manuel"
+   },
+   {
+    "seite": "heim",
+    "zeit": "35:50",
+    "stand": "27:16",
+    "ereignis": "Tor",
+    "nr": 8,
+    "name": "Gjerrud, Lasse"
+   },
+   {
+    "seite": "gast",
+    "zeit": "36:12",
+    "stand": "27:17",
+    "ereignis": "Tor",
+    "nr": 2,
+    "name": "Künzel, Micha"
+   },
+   {
+    "seite": "gast",
+    "zeit": "38:11",
+    "stand": "27:18",
+    "ereignis": "Tor",
+    "nr": 5,
+    "name": "Hofacker, Niels"
+   },
+   {
+    "seite": "heim",
+    "zeit": "39:34",
+    "stand": "28:18",
+    "ereignis": "Tor",
+    "nr": 11,
+    "name": "Jänsch, Jonas"
+   },
+   {
+    "seite": "heim",
+    "zeit": "40:21",
+    "stand": "",
+    "ereignis": "Verwarnung",
+    "nr": 11,
+    "name": "Jänsch, Jonas"
+   },
+   {
+    "seite": "gast",
+    "zeit": "41:26",
+    "stand": "28:19",
+    "ereignis": "Tor",
+    "nr": 2,
+    "name": "Künzel, Micha"
+   },
+   {
+    "seite": "heim",
+    "zeit": "41:40",
+    "stand": "29:19",
+    "ereignis": "Tor",
+    "nr": 15,
+    "name": "Demuth, Torben"
+   },
+   {
+    "seite": "gast",
+    "zeit": "42:36",
+    "stand": "",
+    "ereignis": "2 Minuten",
+    "nr": 81,
+    "name": "Schäfer, Björn"
+   },
+   {
+    "seite": "heim",
+    "zeit": "42:36",
+    "stand": "29:19",
+    "ereignis": "7m ohne Tor",
+    "nr": 15,
+    "name": "Demuth, Torben"
+   },
+   {
+    "seite": "heim",
+    "zeit": "43:15",
+    "stand": "30:19",
+    "ereignis": "Tor",
+    "nr": 11,
+    "name": "Jänsch, Jonas"
+   },
+   {
+    "seite": "gast",
+    "zeit": "43:56",
+    "stand": "30:20",
+    "ereignis": "Tor",
+    "nr": 82,
+    "name": "Holinej, Dennis"
+   },
+   {
+    "seite": "gast",
+    "zeit": "44:47",
+    "stand": "30:21",
+    "ereignis": "Tor",
+    "nr": 82,
+    "name": "Holinej, Dennis"
+   },
+   {
+    "seite": "",
+    "zeit": "46:00",
+    "stand": "",
+    "ereignis": "Auszeit Gast",
+    "nr": null,
+    "name": ""
+   },
+   {
+    "seite": "gast",
+    "zeit": "46:20",
+    "stand": "30:22",
+    "ereignis": "Tor",
+    "nr": 21,
+    "name": "Weingärtner, Manuel"
+   },
+   {
+    "seite": "gast",
+    "zeit": "47:19",
+    "stand": "30:23",
+    "ereignis": "Tor",
+    "nr": 82,
+    "name": "Holinej, Dennis"
+   },
+   {
+    "seite": "",
+    "zeit": "47:25",
+    "stand": "",
+    "ereignis": "Auszeit Heim",
+    "nr": null,
+    "name": ""
+   },
+   {
+    "seite": "heim",
+    "zeit": "47:38",
+    "stand": "31:23",
+    "ereignis": "Tor",
+    "nr": 15,
+    "name": "Demuth, Torben"
+   },
+   {
+    "seite": "gast",
+    "zeit": "48:31",
+    "stand": "31:24",
+    "ereignis": "Tor",
+    "nr": 82,
+    "name": "Holinej, Dennis"
+   },
+   {
+    "seite": "gast",
+    "zeit": "49:10",
+    "stand": "31:25",
+    "ereignis": "Tor",
+    "nr": 82,
+    "name": "Holinej, Dennis"
+   },
+   {
+    "seite": "gast",
+    "zeit": "49:49",
+    "stand": "31:26",
+    "ereignis": "Tor",
+    "nr": 23,
+    "name": "Schneider, Matthias"
+   },
+   {
+    "seite": "gast",
+    "zeit": "50:28",
+    "stand": "31:27",
+    "ereignis": "Tor",
+    "nr": 21,
+    "name": "Weingärtner, Manuel"
+   },
+   {
+    "seite": "heim",
+    "zeit": "51:01",
+    "stand": "32:27",
+    "ereignis": "Tor",
+    "nr": 5,
+    "name": "Köhler, Nico"
+   },
+   {
+    "seite": "heim",
+    "zeit": "51:38",
+    "stand": "33:27",
+    "ereignis": "Tor",
+    "nr": 11,
+    "name": "Jänsch, Jonas"
+   },
+   {
+    "seite": "gast",
+    "zeit": "51:59",
+    "stand": "33:28",
+    "ereignis": "Tor",
+    "nr": 5,
+    "name": "Hofacker, Niels"
+   },
+   {
+    "seite": "heim",
+    "zeit": "52:41",
+    "stand": "34:28",
+    "ereignis": "Tor",
+    "nr": 5,
+    "name": "Köhler, Nico"
+   },
+   {
+    "seite": "heim",
+    "zeit": "53:17",
+    "stand": "35:28",
+    "ereignis": "Tor",
+    "nr": 11,
+    "name": "Jänsch, Jonas"
+   },
+   {
+    "seite": "gast",
+    "zeit": "53:22",
+    "stand": "",
+    "ereignis": "2 Minuten",
+    "nr": 21,
+    "name": "Weingärtner, Manuel"
+   },
+   {
+    "seite": "gast",
+    "zeit": "53:22",
+    "stand": "",
+    "ereignis": "ohne Bericht",
+    "nr": 21,
+    "name": "Weingärtner, Manuel"
+   },
+   {
+    "seite": "heim",
+    "zeit": "54:18",
+    "stand": "36:28",
+    "ereignis": "Tor",
+    "nr": 26,
+    "name": "Vogt, Niklas"
+   },
+   {
+    "seite": "heim",
+    "zeit": "54:58",
+    "stand": "",
+    "ereignis": "2 Minuten",
+    "nr": 24,
+    "name": "Plaum, Fabian"
+   },
+   {
+    "seite": "gast",
+    "zeit": "54:58",
+    "stand": "",
+    "ereignis": "2 Minuten",
+    "nr": 82,
+    "name": "Holinej, Dennis"
+   },
+   {
+    "seite": "gast",
+    "zeit": "55:05",
+    "stand": "36:29",
+    "ereignis": "Tor",
+    "nr": 5,
+    "name": "Hofacker, Niels"
+   },
+   {
+    "seite": "heim",
+    "zeit": "55:18",
+    "stand": "37:29",
+    "ereignis": "Tor",
+    "nr": 26,
+    "name": "Vogt, Niklas"
+   },
+   {
+    "seite": "gast",
+    "zeit": "55:22",
+    "stand": "",
+    "ereignis": "Verwarnung",
+    "nr": null,
+    "name": "A Betz, Oliver"
+   },
+   {
+    "seite": "heim",
+    "zeit": "56:40",
+    "stand": "38:29",
+    "ereignis": "Tor",
+    "nr": 5,
+    "name": "Köhler, Nico"
+   },
+   {
+    "seite": "heim",
+    "zeit": "58:41",
+    "stand": "39:29",
+    "ereignis": "Tor",
+    "nr": 12,
+    "name": "Bender, Joshua"
+   },
+   {
+    "seite": "gast",
+    "zeit": "59:11",
+    "stand": "39:30",
+    "ereignis": "Tor",
+    "nr": 5,
+    "name": "Hofacker, Niels"
+   },
+   {
+    "seite": "gast",
+    "zeit": "60:00",
+    "stand": "39:31",
+    "ereignis": "Tor",
+    "nr": 23,
+    "name": "Schneider, Matthias"
+   }
+  ],
+  "saison": "Offenbach-Hanau 26/27",
+  "gruppe": "492052"
+ },
+ {
   "id": "8259372",
   "status": "genehmigt",
   "nr": "23",
@@ -25356,6 +27780,966 @@
     "ereignis": "Tor",
     "nr": 22,
     "name": "Solloch, Benedikt"
+   }
+  ],
+  "saison": "Offenbach-Hanau 26/27",
+  "gruppe": "492052"
+ },
+ {
+  "id": "8259375",
+  "status": "genehmigt",
+  "nr": "50",
+  "datum": "2026-11-29",
+  "zeit": "17:00",
+  "ort": "Kreuzburghalle Klein-Krotzenburg",
+  "heim": "SG Hainburg II",
+  "gast": "SG Hainhausen",
+  "tore_heim": 32,
+  "tore_gast": 35,
+  "hz_heim": 16,
+  "hz_gast": 19,
+  "spieler": {
+   "heim": [
+    {
+     "nr": 3,
+     "name": "Bauer, Christian",
+     "tore": 3,
+     "tore7": 0,
+     "versuche7": 0,
+     "gelb": false,
+     "zeitstrafen": 0,
+     "rot": false
+    },
+    {
+     "nr": 9,
+     "name": "Schwarzer, Eric",
+     "tore": 1,
+     "tore7": 0,
+     "versuche7": 0,
+     "gelb": true,
+     "zeitstrafen": 0,
+     "rot": false
+    },
+    {
+     "nr": 10,
+     "name": "Grundmann, Nils",
+     "tore": 9,
+     "tore7": 3,
+     "versuche7": 5,
+     "gelb": false,
+     "zeitstrafen": 0,
+     "rot": false
+    },
+    {
+     "nr": 11,
+     "name": "Hoffmann, Simon Elias",
+     "tore": 6,
+     "tore7": 3,
+     "versuche7": 4,
+     "gelb": false,
+     "zeitstrafen": 0,
+     "rot": false
+    },
+    {
+     "nr": 13,
+     "name": "Lohr, Moritz",
+     "tore": 0,
+     "tore7": 0,
+     "versuche7": 0,
+     "gelb": false,
+     "zeitstrafen": 0,
+     "rot": false
+    },
+    {
+     "nr": 16,
+     "name": "Jung, Ulrich",
+     "tore": 0,
+     "tore7": 0,
+     "versuche7": 0,
+     "gelb": false,
+     "zeitstrafen": 0,
+     "rot": false
+    },
+    {
+     "nr": 17,
+     "name": "Schwab, Johannes",
+     "tore": 0,
+     "tore7": 0,
+     "versuche7": 0,
+     "gelb": false,
+     "zeitstrafen": 0,
+     "rot": false
+    },
+    {
+     "nr": 18,
+     "name": "Wurm, Kersten",
+     "tore": 3,
+     "tore7": 0,
+     "versuche7": 0,
+     "gelb": false,
+     "zeitstrafen": 0,
+     "rot": false
+    },
+    {
+     "nr": 25,
+     "name": "Degoutrie, Julian",
+     "tore": 2,
+     "tore7": 0,
+     "versuche7": 0,
+     "gelb": false,
+     "zeitstrafen": 0,
+     "rot": false
+    },
+    {
+     "nr": 26,
+     "name": "Daus, Dominik",
+     "tore": 0,
+     "tore7": 0,
+     "versuche7": 0,
+     "gelb": false,
+     "zeitstrafen": 0,
+     "rot": false
+    },
+    {
+     "nr": 31,
+     "name": "Engelhaupt, Noah",
+     "tore": 0,
+     "tore7": 0,
+     "versuche7": 0,
+     "gelb": false,
+     "zeitstrafen": 1,
+     "rot": false
+    },
+    {
+     "nr": 33,
+     "name": "Stock, Florian",
+     "tore": 8,
+     "tore7": 0,
+     "versuche7": 0,
+     "gelb": false,
+     "zeitstrafen": 0,
+     "rot": false
+    },
+    {
+     "nr": 72,
+     "name": "Kaiser, Adrian",
+     "tore": 0,
+     "tore7": 0,
+     "versuche7": 0,
+     "gelb": false,
+     "zeitstrafen": 0,
+     "rot": false
+    },
+    {
+     "nr": 92,
+     "name": "Racic, Dennis",
+     "tore": 0,
+     "tore7": 0,
+     "versuche7": 0,
+     "gelb": true,
+     "zeitstrafen": 0,
+     "rot": false
+    }
+   ],
+   "gast": [
+    {
+     "nr": 5,
+     "name": "Lienenkämper, Marvin",
+     "tore": 0,
+     "tore7": 0,
+     "versuche7": 0,
+     "gelb": false,
+     "zeitstrafen": 0,
+     "rot": false
+    },
+    {
+     "nr": 9,
+     "name": "Steffens, Christoph",
+     "tore": 10,
+     "tore7": 0,
+     "versuche7": 0,
+     "gelb": false,
+     "zeitstrafen": 0,
+     "rot": false
+    },
+    {
+     "nr": 10,
+     "name": "Mehl, Benedikt",
+     "tore": 5,
+     "tore7": 0,
+     "versuche7": 0,
+     "gelb": false,
+     "zeitstrafen": 2,
+     "rot": false
+    },
+    {
+     "nr": 15,
+     "name": "Langmaack, Noah",
+     "tore": 0,
+     "tore7": 0,
+     "versuche7": 0,
+     "gelb": false,
+     "zeitstrafen": 0,
+     "rot": false
+    },
+    {
+     "nr": 25,
+     "name": "Unro, Daniel",
+     "tore": 2,
+     "tore7": 2,
+     "versuche7": 2,
+     "gelb": false,
+     "zeitstrafen": 0,
+     "rot": false
+    },
+    {
+     "nr": 26,
+     "name": "Merkes, Tommy",
+     "tore": 2,
+     "tore7": 0,
+     "versuche7": 0,
+     "gelb": false,
+     "zeitstrafen": 0,
+     "rot": false
+    },
+    {
+     "nr": 28,
+     "name": "Geyer, Anton",
+     "tore": 6,
+     "tore7": 0,
+     "versuche7": 0,
+     "gelb": true,
+     "zeitstrafen": 0,
+     "rot": false
+    },
+    {
+     "nr": 30,
+     "name": "Bayerl, Victor",
+     "tore": 0,
+     "tore7": 0,
+     "versuche7": 0,
+     "gelb": false,
+     "zeitstrafen": 0,
+     "rot": false
+    },
+    {
+     "nr": 42,
+     "name": "Geisler, Fabio",
+     "tore": 0,
+     "tore7": 0,
+     "versuche7": 0,
+     "gelb": false,
+     "zeitstrafen": 0,
+     "rot": false
+    },
+    {
+     "nr": 59,
+     "name": "Werner, Steven",
+     "tore": 0,
+     "tore7": 0,
+     "versuche7": 0,
+     "gelb": false,
+     "zeitstrafen": 0,
+     "rot": false
+    },
+    {
+     "nr": 75,
+     "name": "Liebrecht, Collin",
+     "tore": 0,
+     "tore7": 0,
+     "versuche7": 0,
+     "gelb": false,
+     "zeitstrafen": 0,
+     "rot": false
+    },
+    {
+     "nr": 76,
+     "name": "Krause, Colin Einar",
+     "tore": 3,
+     "tore7": 0,
+     "versuche7": 0,
+     "gelb": true,
+     "zeitstrafen": 0,
+     "rot": false
+    },
+    {
+     "nr": 89,
+     "name": "Merget, Nicolas",
+     "tore": 0,
+     "tore7": 0,
+     "versuche7": 0,
+     "gelb": true,
+     "zeitstrafen": 0,
+     "rot": false
+    },
+    {
+     "nr": 91,
+     "name": "Liebrecht, Benjamin",
+     "tore": 7,
+     "tore7": 0,
+     "versuche7": 0,
+     "gelb": false,
+     "zeitstrafen": 0,
+     "rot": false
+    }
+   ]
+  },
+  "verlauf": [
+   {
+    "seite": "gast",
+    "zeit": "00:28",
+    "stand": "0:1",
+    "ereignis": "Tor",
+    "nr": 9,
+    "name": "Steffens, Christoph"
+   },
+   {
+    "seite": "heim",
+    "zeit": "01:14",
+    "stand": "1:1",
+    "ereignis": "Tor",
+    "nr": 33,
+    "name": "Stock, Florian"
+   },
+   {
+    "seite": "heim",
+    "zeit": "02:27",
+    "stand": "2:1",
+    "ereignis": "Tor",
+    "nr": 25,
+    "name": "Degoutrie, Julian"
+   },
+   {
+    "seite": "gast",
+    "zeit": "02:38",
+    "stand": "2:2",
+    "ereignis": "Tor",
+    "nr": 76,
+    "name": "Krause, Colin Einar"
+   },
+   {
+    "seite": "heim",
+    "zeit": "03:43",
+    "stand": "3:2",
+    "ereignis": "7m mit Tor",
+    "nr": 11,
+    "name": "Hoffmann, Simon Elias"
+   },
+   {
+    "seite": "heim",
+    "zeit": "04:17",
+    "stand": "4:2",
+    "ereignis": "Tor",
+    "nr": 33,
+    "name": "Stock, Florian"
+   },
+   {
+    "seite": "gast",
+    "zeit": "04:18",
+    "stand": "",
+    "ereignis": "Verwarnung",
+    "nr": 76,
+    "name": "Krause, Colin Einar"
+   },
+   {
+    "seite": "gast",
+    "zeit": "04:36",
+    "stand": "4:3",
+    "ereignis": "Tor",
+    "nr": 9,
+    "name": "Steffens, Christoph"
+   },
+   {
+    "seite": "heim",
+    "zeit": "04:42",
+    "stand": "5:3",
+    "ereignis": "Tor",
+    "nr": 9,
+    "name": "Schwarzer, Eric"
+   },
+   {
+    "seite": "gast",
+    "zeit": "05:24",
+    "stand": "5:4",
+    "ereignis": "Tor",
+    "nr": 91,
+    "name": "Liebrecht, Benjamin"
+   },
+   {
+    "seite": "gast",
+    "zeit": "05:49",
+    "stand": "5:5",
+    "ereignis": "Tor",
+    "nr": 91,
+    "name": "Liebrecht, Benjamin"
+   },
+   {
+    "seite": "heim",
+    "zeit": "06:24",
+    "stand": "6:5",
+    "ereignis": "7m mit Tor",
+    "nr": 11,
+    "name": "Hoffmann, Simon Elias"
+   },
+   {
+    "seite": "gast",
+    "zeit": "06:51",
+    "stand": "6:6",
+    "ereignis": "Tor",
+    "nr": 9,
+    "name": "Steffens, Christoph"
+   },
+   {
+    "seite": "heim",
+    "zeit": "07:02",
+    "stand": "7:6",
+    "ereignis": "Tor",
+    "nr": 3,
+    "name": "Bauer, Christian"
+   },
+   {
+    "seite": "gast",
+    "zeit": "09:04",
+    "stand": "7:7",
+    "ereignis": "Tor",
+    "nr": 9,
+    "name": "Steffens, Christoph"
+   },
+   {
+    "seite": "gast",
+    "zeit": "10:58",
+    "stand": "7:8",
+    "ereignis": "Tor",
+    "nr": 28,
+    "name": "Geyer, Anton"
+   },
+   {
+    "seite": "gast",
+    "zeit": "11:33",
+    "stand": "7:9",
+    "ereignis": "Tor",
+    "nr": 91,
+    "name": "Liebrecht, Benjamin"
+   },
+   {
+    "seite": "heim",
+    "zeit": "12:24",
+    "stand": "8:9",
+    "ereignis": "7m mit Tor",
+    "nr": 11,
+    "name": "Hoffmann, Simon Elias"
+   },
+   {
+    "seite": "gast",
+    "zeit": "13:09",
+    "stand": "8:10",
+    "ereignis": "Tor",
+    "nr": 26,
+    "name": "Merkes, Tommy"
+   },
+   {
+    "seite": "gast",
+    "zeit": "14:10",
+    "stand": "",
+    "ereignis": "Verwarnung",
+    "nr": 89,
+    "name": "Merget, Nicolas"
+   },
+   {
+    "seite": "heim",
+    "zeit": "14:14",
+    "stand": "8:10",
+    "ereignis": "7m ohne Tor",
+    "nr": 11,
+    "name": "Hoffmann, Simon Elias"
+   },
+   {
+    "seite": "heim",
+    "zeit": "15:02",
+    "stand": "9:10",
+    "ereignis": "Tor",
+    "nr": 25,
+    "name": "Degoutrie, Julian"
+   },
+   {
+    "seite": "heim",
+    "zeit": "15:32",
+    "stand": "",
+    "ereignis": "Verwarnung",
+    "nr": 92,
+    "name": "Racic, Dennis"
+   },
+   {
+    "seite": "gast",
+    "zeit": "15:46",
+    "stand": "9:11",
+    "ereignis": "Tor",
+    "nr": 91,
+    "name": "Liebrecht, Benjamin"
+   },
+   {
+    "seite": "heim",
+    "zeit": "16:21",
+    "stand": "10:11",
+    "ereignis": "7m mit Tor",
+    "nr": 10,
+    "name": "Grundmann, Nils"
+   },
+   {
+    "seite": "gast",
+    "zeit": "16:53",
+    "stand": "10:12",
+    "ereignis": "Tor",
+    "nr": 10,
+    "name": "Mehl, Benedikt"
+   },
+   {
+    "seite": "gast",
+    "zeit": "17:28",
+    "stand": "10:13",
+    "ereignis": "Tor",
+    "nr": 9,
+    "name": "Steffens, Christoph"
+   },
+   {
+    "seite": "gast",
+    "zeit": "18:00",
+    "stand": "",
+    "ereignis": "Verwarnung",
+    "nr": 28,
+    "name": "Geyer, Anton"
+   },
+   {
+    "seite": "heim",
+    "zeit": "18:03",
+    "stand": "11:13",
+    "ereignis": "7m mit Tor",
+    "nr": 10,
+    "name": "Grundmann, Nils"
+   },
+   {
+    "seite": "gast",
+    "zeit": "19:38",
+    "stand": "11:14",
+    "ereignis": "Tor",
+    "nr": 28,
+    "name": "Geyer, Anton"
+   },
+   {
+    "seite": "gast",
+    "zeit": "21:02",
+    "stand": "11:15",
+    "ereignis": "Tor",
+    "nr": 28,
+    "name": "Geyer, Anton"
+   },
+   {
+    "seite": "",
+    "zeit": "21:05",
+    "stand": "",
+    "ereignis": "Auszeit Heim",
+    "nr": null,
+    "name": ""
+   },
+   {
+    "seite": "heim",
+    "zeit": "21:35",
+    "stand": "12:15",
+    "ereignis": "7m mit Tor",
+    "nr": 10,
+    "name": "Grundmann, Nils"
+   },
+   {
+    "seite": "heim",
+    "zeit": "22:52",
+    "stand": "13:15",
+    "ereignis": "Tor",
+    "nr": 10,
+    "name": "Grundmann, Nils"
+   },
+   {
+    "seite": "heim",
+    "zeit": "25:06",
+    "stand": "14:15",
+    "ereignis": "Tor",
+    "nr": 33,
+    "name": "Stock, Florian"
+   },
+   {
+    "seite": "heim",
+    "zeit": "25:25",
+    "stand": "",
+    "ereignis": "Verwarnung",
+    "nr": 9,
+    "name": "Schwarzer, Eric"
+   },
+   {
+    "seite": "gast",
+    "zeit": "25:25",
+    "stand": "14:16",
+    "ereignis": "7m mit Tor",
+    "nr": 25,
+    "name": "Unro, Daniel"
+   },
+   {
+    "seite": "heim",
+    "zeit": "25:59",
+    "stand": "14:16",
+    "ereignis": "7m ohne Tor",
+    "nr": 10,
+    "name": "Grundmann, Nils"
+   },
+   {
+    "seite": "heim",
+    "zeit": "26:07",
+    "stand": "15:16",
+    "ereignis": "Tor",
+    "nr": 10,
+    "name": "Grundmann, Nils"
+   },
+   {
+    "seite": "heim",
+    "zeit": "26:29",
+    "stand": "16:16",
+    "ereignis": "Tor",
+    "nr": 10,
+    "name": "Grundmann, Nils"
+   },
+   {
+    "seite": "",
+    "zeit": "26:42",
+    "stand": "",
+    "ereignis": "Auszeit Gast",
+    "nr": null,
+    "name": ""
+   },
+   {
+    "seite": "gast",
+    "zeit": "27:26",
+    "stand": "16:17",
+    "ereignis": "Tor",
+    "nr": 91,
+    "name": "Liebrecht, Benjamin"
+   },
+   {
+    "seite": "gast",
+    "zeit": "28:18",
+    "stand": "16:18",
+    "ereignis": "Tor",
+    "nr": 10,
+    "name": "Mehl, Benedikt"
+   },
+   {
+    "seite": "gast",
+    "zeit": "29:41",
+    "stand": "16:19",
+    "ereignis": "Tor",
+    "nr": 28,
+    "name": "Geyer, Anton"
+   },
+   {
+    "seite": "gast",
+    "zeit": "31:27",
+    "stand": "16:20",
+    "ereignis": "Tor",
+    "nr": 9,
+    "name": "Steffens, Christoph"
+   },
+   {
+    "seite": "gast",
+    "zeit": "31:41",
+    "stand": "",
+    "ereignis": "2 Minuten",
+    "nr": 10,
+    "name": "Mehl, Benedikt"
+   },
+   {
+    "seite": "heim",
+    "zeit": "33:47",
+    "stand": "17:20",
+    "ereignis": "Tor",
+    "nr": 3,
+    "name": "Bauer, Christian"
+   },
+   {
+    "seite": "gast",
+    "zeit": "34:06",
+    "stand": "17:21",
+    "ereignis": "Tor",
+    "nr": 10,
+    "name": "Mehl, Benedikt"
+   },
+   {
+    "seite": "gast",
+    "zeit": "34:37",
+    "stand": "17:22",
+    "ereignis": "Tor",
+    "nr": 9,
+    "name": "Steffens, Christoph"
+   },
+   {
+    "seite": "heim",
+    "zeit": "35:28",
+    "stand": "18:22",
+    "ereignis": "Tor",
+    "nr": 33,
+    "name": "Stock, Florian"
+   },
+   {
+    "seite": "gast",
+    "zeit": "36:39",
+    "stand": "18:23",
+    "ereignis": "Tor",
+    "nr": 76,
+    "name": "Krause, Colin Einar"
+   },
+   {
+    "seite": "gast",
+    "zeit": "37:38",
+    "stand": "18:24",
+    "ereignis": "Tor",
+    "nr": 91,
+    "name": "Liebrecht, Benjamin"
+   },
+   {
+    "seite": "gast",
+    "zeit": "38:31",
+    "stand": "18:25",
+    "ereignis": "Tor",
+    "nr": 10,
+    "name": "Mehl, Benedikt"
+   },
+   {
+    "seite": "heim",
+    "zeit": "38:44",
+    "stand": "19:25",
+    "ereignis": "Tor",
+    "nr": 11,
+    "name": "Hoffmann, Simon Elias"
+   },
+   {
+    "seite": "gast",
+    "zeit": "39:09",
+    "stand": "19:26",
+    "ereignis": "Tor",
+    "nr": 91,
+    "name": "Liebrecht, Benjamin"
+   },
+   {
+    "seite": "heim",
+    "zeit": "39:32",
+    "stand": "20:26",
+    "ereignis": "Tor",
+    "nr": 10,
+    "name": "Grundmann, Nils"
+   },
+   {
+    "seite": "heim",
+    "zeit": "40:11",
+    "stand": "21:26",
+    "ereignis": "Tor",
+    "nr": 33,
+    "name": "Stock, Florian"
+   },
+   {
+    "seite": "heim",
+    "zeit": "40:33",
+    "stand": "22:26",
+    "ereignis": "Tor",
+    "nr": 11,
+    "name": "Hoffmann, Simon Elias"
+   },
+   {
+    "seite": "heim",
+    "zeit": "43:10",
+    "stand": "23:26",
+    "ereignis": "Tor",
+    "nr": 33,
+    "name": "Stock, Florian"
+   },
+   {
+    "seite": "heim",
+    "zeit": "44:33",
+    "stand": "24:26",
+    "ereignis": "Tor",
+    "nr": 18,
+    "name": "Wurm, Kersten"
+   },
+   {
+    "seite": "gast",
+    "zeit": "45:39",
+    "stand": "24:27",
+    "ereignis": "Tor",
+    "nr": 26,
+    "name": "Merkes, Tommy"
+   },
+   {
+    "seite": "gast",
+    "zeit": "46:29",
+    "stand": "24:28",
+    "ereignis": "Tor",
+    "nr": 9,
+    "name": "Steffens, Christoph"
+   },
+   {
+    "seite": "heim",
+    "zeit": "46:49",
+    "stand": "25:28",
+    "ereignis": "Tor",
+    "nr": 18,
+    "name": "Wurm, Kersten"
+   },
+   {
+    "seite": "heim",
+    "zeit": "47:02",
+    "stand": "26:28",
+    "ereignis": "Tor",
+    "nr": 10,
+    "name": "Grundmann, Nils"
+   },
+   {
+    "seite": "heim",
+    "zeit": "47:08",
+    "stand": "",
+    "ereignis": "2 Minuten",
+    "nr": 31,
+    "name": "Engelhaupt, Noah"
+   },
+   {
+    "seite": "gast",
+    "zeit": "47:24",
+    "stand": "26:29",
+    "ereignis": "Tor",
+    "nr": 9,
+    "name": "Steffens, Christoph"
+   },
+   {
+    "seite": "heim",
+    "zeit": "47:52",
+    "stand": "26:29",
+    "ereignis": "7m ohne Tor",
+    "nr": 10,
+    "name": "Grundmann, Nils"
+   },
+   {
+    "seite": "heim",
+    "zeit": "50:58",
+    "stand": "27:29",
+    "ereignis": "Tor",
+    "nr": 18,
+    "name": "Wurm, Kersten"
+   },
+   {
+    "seite": "gast",
+    "zeit": "51:05",
+    "stand": "27:30",
+    "ereignis": "7m mit Tor",
+    "nr": 25,
+    "name": "Unro, Daniel"
+   },
+   {
+    "seite": "gast",
+    "zeit": "52:35",
+    "stand": "27:31",
+    "ereignis": "Tor",
+    "nr": 10,
+    "name": "Mehl, Benedikt"
+   },
+   {
+    "seite": "gast",
+    "zeit": "53:39",
+    "stand": "27:32",
+    "ereignis": "Tor",
+    "nr": 28,
+    "name": "Geyer, Anton"
+   },
+   {
+    "seite": "gast",
+    "zeit": "53:54",
+    "stand": "",
+    "ereignis": "2 Minuten",
+    "nr": 10,
+    "name": "Mehl, Benedikt"
+   },
+   {
+    "seite": "",
+    "zeit": "55:39",
+    "stand": "",
+    "ereignis": "Auszeit Heim",
+    "nr": null,
+    "name": ""
+   },
+   {
+    "seite": "heim",
+    "zeit": "55:49",
+    "stand": "28:32",
+    "ereignis": "Tor",
+    "nr": 33,
+    "name": "Stock, Florian"
+   },
+   {
+    "seite": "heim",
+    "zeit": "56:44",
+    "stand": "29:32",
+    "ereignis": "Tor",
+    "nr": 11,
+    "name": "Hoffmann, Simon Elias"
+   },
+   {
+    "seite": "heim",
+    "zeit": "57:07",
+    "stand": "30:32",
+    "ereignis": "Tor",
+    "nr": 10,
+    "name": "Grundmann, Nils"
+   },
+   {
+    "seite": "",
+    "zeit": "57:20",
+    "stand": "",
+    "ereignis": "Auszeit Gast",
+    "nr": null,
+    "name": ""
+   },
+   {
+    "seite": "gast",
+    "zeit": "57:29",
+    "stand": "30:33",
+    "ereignis": "Tor",
+    "nr": 9,
+    "name": "Steffens, Christoph"
+   },
+   {
+    "seite": "heim",
+    "zeit": "58:01",
+    "stand": "31:33",
+    "ereignis": "Tor",
+    "nr": 33,
+    "name": "Stock, Florian"
+   },
+   {
+    "seite": "gast",
+    "zeit": "58:19",
+    "stand": "31:34",
+    "ereignis": "Tor",
+    "nr": 28,
+    "name": "Geyer, Anton"
+   },
+   {
+    "seite": "gast",
+    "zeit": "58:41",
+    "stand": "31:35",
+    "ereignis": "Tor",
+    "nr": 76,
+    "name": "Krause, Colin Einar"
+   },
+   {
+    "seite": "heim",
+    "zeit": "59:42",
+    "stand": "32:35",
+    "ereignis": "Tor",
+    "nr": 3,
+    "name": "Bauer, Christian"
    }
   ],
   "saison": "Offenbach-Hanau 26/27",
