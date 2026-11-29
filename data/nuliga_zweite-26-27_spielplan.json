@@ -582,10 +582,10 @@
   "nr": "54",
   "heim": "HSG Preagberg III",
   "gast": "TV Wächtersbach II",
-  "ergebnis_roh": "Seyf.",
-  "tore_heim": null,
-  "tore_gast": null,
-  "meeting": null
+  "ergebnis_roh": "4:7",
+  "tore_heim": 4,
+  "tore_gast": 7,
+  "meeting": "8259322"
  },
  {
   "datum": "2026-11-29",
@@ -594,9 +594,9 @@
   "nr": "50",
   "heim": "SG Hainburg II",
   "gast": "SG Hainhausen",
-  "ergebnis_roh": "Mark.",
-  "tore_heim": null,
-  "tore_gast": null,
+  "ergebnis_roh": "0:0",
+  "tore_heim": 0,
+  "tore_gast": 0,
   "meeting": null
  },
  {
