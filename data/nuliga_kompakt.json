@@ -1,6 +1,6 @@
 {
  "team": "TV Wächtersbach",
- "erstellt": "2026-11-30T06:50",
+ "erstellt": "2026-12-01T07:45",
  "spiele": [
   {
    "nr": "3",
@@ -1171,7 +1171,7 @@
    "gegner": "HSG Dietzenbach",
    "tore_eigene": 36,
    "tore_gegner": 37,
-   "status": "offen",
+   "status": "genehmigt",
    "halbzeit": "16:18",
    "zweite_halbzeit": "20:19",
    "spieler": [
