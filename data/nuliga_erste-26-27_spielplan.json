@@ -918,10 +918,10 @@
   "nr": "79",
   "heim": "TV Wächtersbach",
   "gast": "SG Hainburg",
-  "ergebnis_roh": "0:0",
-  "tore_heim": 0,
-  "tore_gast": 0,
-  "meeting": null
+  "ergebnis_roh": "49:34",
+  "tore_heim": 49,
+  "tore_gast": 34,
+  "meeting": "8259052"
  },
  {
   "datum": "2026-12-05",
@@ -930,10 +930,10 @@
   "nr": "84",
   "heim": "HSG Hanau III",
   "gast": "TV Altenhaßlau",
-  "ergebnis_roh": "0:0",
-  "tore_heim": 0,
-  "tore_gast": 0,
-  "meeting": null
+  "ergebnis_roh": "36:28",
+  "tore_heim": 36,
+  "tore_gast": 28,
+  "meeting": "8259134"
  },
  {
   "datum": "2026-12-05",
@@ -942,9 +942,9 @@
   "nr": "82",
   "heim": "TGS Niederrodenbach",
   "gast": "TV Gelnhausen II",
-  "ergebnis_roh": "Turs.",
-  "tore_heim": null,
-  "tore_gast": null,
+  "ergebnis_roh": "0:0",
+  "tore_heim": 0,
+  "tore_gast": 0,
   "meeting": null
  },
  {

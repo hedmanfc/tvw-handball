@@ -630,10 +630,10 @@
   "nr": "59",
   "heim": "TV Altenhaßlau II",
   "gast": "SG Bruchköbel III",
-  "ergebnis_roh": "0:0",
-  "tore_heim": 0,
-  "tore_gast": 0,
-  "meeting": null
+  "ergebnis_roh": "37:36",
+  "tore_heim": 37,
+  "tore_gast": 36,
+  "meeting": "8259331"
  },
  {
   "datum": "2026-12-05",
@@ -642,10 +642,10 @@
   "nr": "123",
   "heim": "HSG Kinzigtal",
   "gast": "SG Hainhausen",
-  "ergebnis_roh": "Merz",
-  "tore_heim": null,
-  "tore_gast": null,
-  "meeting": null
+  "ergebnis_roh": "4:3",
+  "tore_heim": 4,
+  "tore_gast": 3,
+  "meeting": "8259376"
  },
  {
   "datum": "2026-12-06",
