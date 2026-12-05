@@ -942,10 +942,10 @@
   "nr": "82",
   "heim": "TGS Niederrodenbach",
   "gast": "TV Gelnhausen II",
-  "ergebnis_roh": "0:0",
-  "tore_heim": 0,
-  "tore_gast": 0,
-  "meeting": null
+  "ergebnis_roh": "26:31",
+  "tore_heim": 26,
+  "tore_gast": 31,
+  "meeting": "8259068"
  },
  {
   "datum": "2026-12-06",
