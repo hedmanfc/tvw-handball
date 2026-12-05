@@ -618,10 +618,10 @@
   "nr": "60",
   "heim": "TV Wächtersbach II",
   "gast": "TV Langenselbold III",
-  "ergebnis_roh": "Hölz.",
-  "tore_heim": null,
-  "tore_gast": null,
-  "meeting": null
+  "ergebnis_roh": "30:29",
+  "tore_heim": 30,
+  "tore_gast": 29,
+  "meeting": "8259346"
  },
  {
   "datum": "2026-12-05",
@@ -630,9 +630,9 @@
   "nr": "59",
   "heim": "TV Altenhaßlau II",
   "gast": "SG Bruchköbel III",
-  "ergebnis_roh": "Molk.",
-  "tore_heim": null,
-  "tore_gast": null,
+  "ergebnis_roh": "0:0",
+  "tore_heim": 0,
+  "tore_gast": 0,
   "meeting": null
  },
  {
@@ -666,7 +666,7 @@
   "nr": "58",
   "heim": "TSG Offenbach-Bürgel III",
   "gast": "HSG Dietesh./Mühlh. II",
-  "ergebnis_roh": "Mark.",
+  "ergebnis_roh": "Pete.",
   "tore_heim": null,
   "tore_gast": null,
   "meeting": null

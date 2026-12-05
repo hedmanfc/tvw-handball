@@ -918,9 +918,21 @@
   "nr": "79",
   "heim": "TV Wächtersbach",
   "gast": "SG Hainburg",
-  "ergebnis_roh": "Scha./Spor.",
-  "tore_heim": null,
-  "tore_gast": null,
+  "ergebnis_roh": "0:0",
+  "tore_heim": 0,
+  "tore_gast": 0,
+  "meeting": null
+ },
+ {
+  "datum": "2026-12-05",
+  "zeit": "18:00",
+  "halle_code": "17128",
+  "nr": "84",
+  "heim": "HSG Hanau III",
+  "gast": "TV Altenhaßlau",
+  "ergebnis_roh": "0:0",
+  "tore_heim": 0,
+  "tore_gast": 0,
   "meeting": null
  },
  {
@@ -930,19 +942,7 @@
   "nr": "82",
   "heim": "TGS Niederrodenbach",
   "gast": "TV Gelnhausen II",
-  "ergebnis_roh": "Lind./Pach.",
-  "tore_heim": null,
-  "tore_gast": null,
-  "meeting": null
- },
- {
-  "datum": "2026-12-05",
-  "zeit": "20:00",
-  "halle_code": "17128",
-  "nr": "84",
-  "heim": "HSG Hanau III",
-  "gast": "TV Altenhaßlau",
-  "ergebnis_roh": "Reis./Reis.",
+  "ergebnis_roh": "Turs.",
   "tore_heim": null,
   "tore_gast": null,
   "meeting": null
@@ -954,7 +954,7 @@
   "nr": "80",
   "heim": "HSG Preagberg",
   "gast": "TV Langenselbold",
-  "ergebnis_roh": "Pore./Rein",
+  "ergebnis_roh": "Rein",
   "tore_heim": null,
   "tore_gast": null,
   "meeting": null
