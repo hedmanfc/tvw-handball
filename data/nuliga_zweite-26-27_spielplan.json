@@ -666,9 +666,9 @@
   "nr": "58",
   "heim": "TSG Offenbach-Bürgel III",
   "gast": "HSG Dietesh./Mühlh. II",
-  "ergebnis_roh": "10:14",
-  "tore_heim": 10,
-  "tore_gast": 14,
+  "ergebnis_roh": "22:35",
+  "tore_heim": 22,
+  "tore_gast": 35,
   "meeting": "8259414"
  },
  {
@@ -678,9 +678,9 @@
   "nr": "55",
   "heim": "HSG Preagberg III",
   "gast": "HSG Dietzenbach II",
-  "ergebnis_roh": "Thom",
-  "tore_heim": null,
-  "tore_gast": null,
+  "ergebnis_roh": "0:0",
+  "tore_heim": 0,
+  "tore_gast": 0,
   "meeting": null
  },
  {

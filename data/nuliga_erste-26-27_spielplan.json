@@ -954,10 +954,10 @@
   "nr": "80",
   "heim": "HSG Preagberg",
   "gast": "TV Langenselbold",
-  "ergebnis_roh": "0:0",
-  "tore_heim": 0,
-  "tore_gast": 0,
-  "meeting": null
+  "ergebnis_roh": "42:43",
+  "tore_heim": 42,
+  "tore_gast": 43,
+  "meeting": "8258978"
  },
  {
   "datum": "2026-12-06",
@@ -966,9 +966,9 @@
   "nr": "78",
   "heim": "HSG Rodgau/N.-Roden III",
   "gast": "HSG Dietzenbach",
-  "ergebnis_roh": "Jüng./Lamp.",
-  "tore_heim": null,
-  "tore_gast": null,
+  "ergebnis_roh": "0:0",
+  "tore_heim": 0,
+  "tore_gast": 0,
   "meeting": null
  },
  {
@@ -978,9 +978,9 @@
   "nr": "83",
   "heim": "HSG Dreieich",
   "gast": "TSG Offenbach-Bürgel II",
-  "ergebnis_roh": "Bött./Wern.",
-  "tore_heim": null,
-  "tore_gast": null,
+  "ergebnis_roh": "0:0",
+  "tore_heim": 0,
+  "tore_gast": 0,
   "meeting": null
  },
  {
