@@ -678,10 +678,10 @@
   "nr": "55",
   "heim": "HSG Preagberg III",
   "gast": "HSG Dietzenbach II",
-  "ergebnis_roh": "0:0",
-  "tore_heim": 0,
-  "tore_gast": 0,
-  "meeting": null
+  "ergebnis_roh": "35:29",
+  "tore_heim": 35,
+  "tore_gast": 29,
+  "meeting": "8259384"
  },
  {
   "datum": "2026-12-12",

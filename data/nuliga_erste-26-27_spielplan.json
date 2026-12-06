@@ -966,10 +966,10 @@
   "nr": "78",
   "heim": "HSG Rodgau/N.-Roden III",
   "gast": "HSG Dietzenbach",
-  "ergebnis_roh": "0:0",
-  "tore_heim": 0,
-  "tore_gast": 0,
-  "meeting": null
+  "ergebnis_roh": "30:27",
+  "tore_heim": 30,
+  "tore_gast": 27,
+  "meeting": "8259017"
  },
  {
   "datum": "2026-12-06",
@@ -978,10 +978,10 @@
   "nr": "83",
   "heim": "HSG Dreieich",
   "gast": "TSG Offenbach-Bürgel II",
-  "ergebnis_roh": "0:0",
-  "tore_heim": 0,
-  "tore_gast": 0,
-  "meeting": null
+  "ergebnis_roh": "36:35",
+  "tore_heim": 36,
+  "tore_gast": 35,
+  "meeting": "8259019"
  },
  {
   "datum": "2026-12-12",
