@@ -654,10 +654,10 @@
   "nr": "56",
   "heim": "MSG Hanau/Erlensee",
   "gast": "SG Hainburg II",
-  "ergebnis_roh": "Grot.",
-  "tore_heim": null,
-  "tore_gast": null,
-  "meeting": null
+  "ergebnis_roh": "32:38",
+  "tore_heim": 32,
+  "tore_gast": 38,
+  "meeting": "8259393"
  },
  {
   "datum": "2026-12-06",
@@ -666,10 +666,10 @@
   "nr": "58",
   "heim": "TSG Offenbach-Bürgel III",
   "gast": "HSG Dietesh./Mühlh. II",
-  "ergebnis_roh": "Pete.",
-  "tore_heim": null,
-  "tore_gast": null,
-  "meeting": null
+  "ergebnis_roh": "10:14",
+  "tore_heim": 10,
+  "tore_gast": 14,
+  "meeting": "8259414"
  },
  {
   "datum": "2026-12-06",
