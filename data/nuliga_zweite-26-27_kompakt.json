@@ -1,6 +1,6 @@
 {
  "team": "TV Wächtersbach II",
- "erstellt": "2026-12-05T21:13",
+ "erstellt": "2026-12-08T06:27",
  "spiele": [
   {
    "nr": "6",
@@ -776,7 +776,7 @@
    "gegner": "TV Langenselbold III",
    "tore_eigene": 30,
    "tore_gegner": 29,
-   "status": "offen",
+   "status": "genehmigt",
    "halbzeit": "15:16",
    "zweite_halbzeit": "15:13",
    "spieler": [
