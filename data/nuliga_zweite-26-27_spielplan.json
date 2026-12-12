@@ -690,10 +690,10 @@
   "nr": "62",
   "heim": "SG Hainburg II",
   "gast": "HSG Preagberg III",
-  "ergebnis_roh": "Broß.",
-  "tore_heim": null,
-  "tore_gast": null,
-  "meeting": null
+  "ergebnis_roh": "40:33",
+  "tore_heim": 40,
+  "tore_gast": 33,
+  "meeting": "8259395"
  },
  {
   "datum": "2026-12-12",
@@ -702,10 +702,10 @@
   "nr": "61",
   "heim": "HSG Dietzenbach II",
   "gast": "TV Wächtersbach II",
-  "ergebnis_roh": "Lenh.",
-  "tore_heim": null,
-  "tore_gast": null,
-  "meeting": null
+  "ergebnis_roh": "32:30",
+  "tore_heim": 32,
+  "tore_gast": 30,
+  "meeting": "8259405"
  },
  {
   "datum": "2026-12-12",
@@ -714,10 +714,10 @@
   "nr": "65",
   "heim": "SG Bruchköbel III",
   "gast": "TSG Offenbach-Bürgel III",
-  "ergebnis_roh": "Vazq.",
-  "tore_heim": null,
-  "tore_gast": null,
-  "meeting": null
+  "ergebnis_roh": "52:24",
+  "tore_heim": 52,
+  "tore_gast": 24,
+  "meeting": "8259336"
  },
  {
   "datum": "2026-12-12",
@@ -726,10 +726,10 @@
   "nr": "64",
   "heim": "HSG Dietesh./Mühlh. II",
   "gast": "SG Hainhausen",
-  "ergebnis_roh": "Zwir.",
-  "tore_heim": null,
-  "tore_gast": null,
-  "meeting": null
+  "ergebnis_roh": "29:29",
+  "tore_heim": 29,
+  "tore_gast": 29,
+  "meeting": "8259397"
  },
  {
   "datum": "2026-12-13",
@@ -750,7 +750,7 @@
   "nr": "66",
   "heim": "TV Langenselbold III",
   "gast": "TV Altenhaßlau II",
-  "ergebnis_roh": "Broß.",
+  "ergebnis_roh": "Luka.",
   "tore_heim": null,
   "tore_gast": null,
   "meeting": null

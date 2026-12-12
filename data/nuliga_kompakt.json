@@ -1,6 +1,6 @@
 {
  "team": "TV Wächtersbach",
- "erstellt": "2026-12-08T06:27",
+ "erstellt": "2026-12-12T21:34",
  "spiele": [
   {
    "nr": "3",
@@ -1296,7 +1296,7 @@
    "gegner": "SG Hainburg",
    "tore_eigene": 49,
    "tore_gegner": 34,
-   "status": "offen",
+   "status": "genehmigt",
    "halbzeit": "22:14",
    "zweite_halbzeit": "27:20",
    "spieler": [

@@ -990,10 +990,10 @@
   "nr": "86",
   "heim": "SG Hainburg",
   "gast": "HSG Rodgau/N.-Roden III",
-  "ergebnis_roh": "Turs.",
-  "tore_heim": null,
-  "tore_gast": null,
-  "meeting": null
+  "ergebnis_roh": "30:35",
+  "tore_heim": 30,
+  "tore_gast": 35,
+  "meeting": "8259135"
  },
  {
   "datum": "2026-12-12",
@@ -1002,10 +1002,10 @@
   "nr": "81",
   "heim": "TGS Seligenstadt",
   "gast": "HSG Oberhessen",
-  "ergebnis_roh": "Thom",
-  "tore_heim": null,
-  "tore_gast": null,
-  "meeting": null
+  "ergebnis_roh": "41:38",
+  "tore_heim": 41,
+  "tore_gast": 38,
+  "meeting": "8259084"
  },
  {
   "datum": "2026-12-17",
@@ -1026,7 +1026,7 @@
   "nr": "89",
   "heim": "TV Gelnhausen II",
   "gast": "TGS Seligenstadt",
-  "ergebnis_roh": "Eben./Schw.",
+  "ergebnis_roh": "Eben./Latr.",
   "tore_heim": null,
   "tore_gast": null,
   "meeting": null
@@ -1080,8 +1080,8 @@
   "meeting": null
  },
  {
-  "datum": "2026-12-31",
-  "zeit": "23:59",
+  "datum": "2027-01-15",
+  "zeit": "20:15",
   "halle_code": "17154",
   "nr": "62",
   "heim": "HSG Rodgau/N.-Roden III",
