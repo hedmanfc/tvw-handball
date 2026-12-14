@@ -738,10 +738,10 @@
   "nr": "63",
   "heim": "HSG Kinzigtal",
   "gast": "MSG Hanau/Erlensee",
-  "ergebnis_roh": "Wieg.",
-  "tore_heim": null,
-  "tore_gast": null,
-  "meeting": null
+  "ergebnis_roh": "31:26",
+  "tore_heim": 31,
+  "tore_gast": 26,
+  "meeting": "8259354"
  },
  {
   "datum": "2026-12-13",
@@ -750,10 +750,10 @@
   "nr": "66",
   "heim": "TV Langenselbold III",
   "gast": "TV Altenhaßlau II",
-  "ergebnis_roh": "Luka.",
-  "tore_heim": null,
-  "tore_gast": null,
-  "meeting": null
+  "ergebnis_roh": "28:20",
+  "tore_heim": 28,
+  "tore_gast": 20,
+  "meeting": "8259399"
  },
  {
   "datum": "2026-12-19",
